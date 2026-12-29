@@ -1,0 +1,76 @@
+/* Pro option lock styles in the Elementor editor panel */
+
+/*
+ * Greys out Pro options in native selects. `option.efpe-pro-option` is the flag
+ * set by efpe-editor.js; `option:disabled` catches the same nodes without relying
+ * on our class, so the styling holds even if the class is stripped by a re-render.
+ */
+#elementor-panel select option.efpe-pro-option,
+#elementor-panel select option:disabled {
+    color: #a0aab0;
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+#elementor-panel .elementor-control-field label.efpe-pro-label {
+    pointer-events: none;
+    opacity: 0.7;
+    user-select: none;
+    cursor: not-allowed;
+}
+
+#elementor-panel .elementor-control-field label.efpe-pro-label input {
+    pointer-events: none;
+    opacity: 1;
+}
+.switcher_pro_only label.elementor-switch {
+    pointer-events: none;
+    opacity: 0.7 !important;
+    user-select: none;
+    cursor: not-allowed;
+}
+.switcher_pro_only label.elementor-switch .elementor-switch-label::after {
+    content: 'Pro';
+}
+/*
+ * Instant greying at first paint, before any JS has run. This rule is POSITIONAL:
+ * it assumes every option after the first is Pro, so only add the
+ * `some_option_pro_only` class to a control where that is actually true. Adding a
+ * free option anywhere below the first one will grey it out by mistake. The
+ * authoritative, label-driven lock is applied by efpe-editor.js on top of this.
+ *
+ * Currently valid for: Type of Event, Pagination Type, Transition Effect,
+ * Zoom Effect, Image Mode, Filter Type, and the carousel's own Pagination Type
+ * (Dots free, Number Pro).
+ */
+.some_option_pro_only select option:nth-child(n+2) {
+    color: #a0aab0;
+    opacity: 0.7;
+    pointer-events: none;
+}
+
+/*
+ * Select2 controls (e.g. Replace With, Social Share) print their dropdown into
+ * <body>, outside #elementor-panel, so the rules above can't reach them. These
+ * styles (loaded only in the Elementor editor) give the disabled Pro options the
+ * same greyed-out, not-selectable look as the native selects above. The selector
+ * stays theme-agnostic and covers both Select2 disabled markers (aria attribute
+ * and class), plus our own efpe-pro-option flag added in JS.
+ */
+.select2-results__option[aria-disabled="true"],
+.select2-results__option.select2-results__option--disabled,
+.select2-results__option.efpe-pro-option {
+    color: #a0aab0 !important;
+    opacity: 0.6 !important;
+    cursor: not-allowed !important;
+    pointer-events: none !important;
+}
+
+/* Pre-made Templates have no Style-tab controls, so the tab is hidden for them.
+   Elementor's own `.elementor-panel .elementor-panel-navigation .elementor-panel-navigation-tab`
+   rule applies `all: unset`, which resets `display` too. It has the same specificity as a
+   three-class selector and loads after this file, so the scope is widened to out-rank it and
+   `!important` guards against `all` being re-applied by a later Elementor build. */
+.elementor-panel .elementor-panel-navigation .elementor-panel-navigation-tab.efpe-tab-hidden {
+    display: none !important;
+}

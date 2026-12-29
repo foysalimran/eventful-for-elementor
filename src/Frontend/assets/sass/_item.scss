@@ -1,0 +1,510 @@
+.ta-efpe-section .eventful__item__btn { padding: 6px 20px; }// Thumbnail
+.ta-efpe-section .efpe-events .eventful__item--thumbnail { overflow: hidden; }
+
+.ta-efpe-section .efpe-item {
+  .eventful__item--thumbnail {
+    img {
+      max-width: 100%;
+      transition: 0.3s;
+      height: auto;
+    }
+  }// Archive badge
+  .eventful__item--archive {
+    position: absolute;
+    top: 15px;
+    left: 12px;
+
+    li {
+      list-style: none;
+      color: #fff;
+      text-decoration: none;
+      background-color: #000000;
+      padding: 6px 12px;
+      border-radius: 7px;
+      font-size: 14px;
+    }
+
+    a { color: #fff; }
+
+    &.top_right    { top: 15px; right: 12px; left: auto; }
+    &.top_center   { top: 15px; left: 50%; transform: translateX(-50%); }
+    &.bottom_left  { top: auto; bottom: 15px; left: 12px; }
+    &.bottom_right { top: auto; bottom: 15px; right: 12px; left: auto; }
+    &.bottom_center { top: auto; bottom: 15px; left: 50%; transform: translateX(-50%); }
+  }// Title
+  .eventful__item--title {
+    margin: 0;
+
+    &,
+    a {
+      font-size: 24px;
+      line-height: 24px;
+      margin-top: 0;
+      color: #111111;
+      font-weight: 700;
+      word-break: break-word;
+      text-decoration: none;
+      text-transform: none;
+    }
+  }// Meta
+  .eventful__item--meta {
+    ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      line-height: 1;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+
+      li {
+        margin: 0 0 5px 0;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 5px;
+
+        i,
+        img { margin-right: 3px; float: left; }
+
+        img { margin-bottom: -4px; }
+
+        a {
+          display: inline-block;
+          text-decoration: none;
+          box-shadow: none;
+        }
+      }
+    }
+
+    &.event_meta ul li { position: relative; }
+  }// Content
+  .eventful__item__content {
+    margin-bottom: 16px;
+    color: #111111;
+
+    p:first-of-type { margin-top: 0; }
+    p:last-of-type  { margin-bottom: 0; }
+
+    .eventful__item__content__readmore {
+      margin-top: 15px;
+
+      a {
+        display: inline-block;
+        border: 1px solid;
+        padding: 7px 12px;
+        box-shadow: 0 0 0;
+        text-decoration: none;
+      }
+    }
+  }
+}// Social share
+.ta-efpe-section .efpe-events .eventful__item__socail-share {
+  margin-bottom: 10px;
+
+  a {
+    display: inline-block;
+    text-align: center;
+    margin-right: 1px;
+    color: #fff;
+    margin-bottom: 5px;
+
+    i {
+      height: 30px;
+      width: 30px;
+      font-size: 16px;
+      line-height: 30px;
+      background-color: #55acee;
+      border-radius: 50%;
+    }
+
+    &.efpe-twitter  i { background-color: #55acee; }
+    &.efpe-facebook i { background-color: #3b5999; }
+    &.efpe-linkedin i { background-color: #0077b5; }
+    &.efpe-xing     i { background: #1a7576; }
+    &.efpe-pocket   i { background: #ef4056; }
+    &.efpe-digg     i { background: #262626; }
+    &.efpe-envelope i { background: #7d7d7d; }
+    &.efpe-instagram i { background: #e4405f; }
+    &.efpe-vk       i { background-color: #4c75a3; }
+    &.efpe-tumblr   i { background-color: #34465d; }
+    &.efpe-pinterest i { background-color: #bd081c; }
+    &.efpe-reddit   i { background-color: #ff5700; }
+    &.efpe-blogger  i { background-color: #f57d00; }
+    &.efpe-whatsapp i { background-color: #25d366; }
+
+    &.eventful_for_elementor_circle  i { border-radius: 50%; }
+    &.eventful_for_elementor_square  i { border-radius: 0; }
+    &.eventful_for_elementor_rounded i { border-radius: 3px; }
+
+    &.icon_only i {
+      border-radius: 0;
+      background-color: transparent;
+      border: none;
+      color: #666;
+    }
+  }
+}// Image effects
+.ta-efpe-section .efpe-events {
+  .zoom_out img          { transform: scale(1.08); }
+  .zoom_in:hover img     { transform: scale(1.08); }
+  .zoom_out:hover img    { transform: scale(1); }
+}
+
+.ta-efpe-section .efpe-item {
+  &.gray_and_normal img  { filter: grayscale(100%); }
+  &.gray_and_normal:hover img { filter: grayscale(0); }
+  &.gray_on_hover img    { filter: grayscale(0); }
+  &.gray_on_hover:hover img { filter: grayscale(100%); }
+  &.always_gray img      { filter: grayscale(100%); }
+}// Layout: left thumb
+.ta-efpe-section .efpe-item.left-thumb {
+  .ta-efpe-post {
+    display: flex;
+    align-items: flex-start;
+    flex-direction: unset;
+  }
+
+  .eventful__item__details { margin-left: 20px; }
+
+  // A fixed basis, as for right-thumb, so the image width doesn't follow the text length.
+  .eventful__item--thumbnail {
+    order: unset;
+    flex: 0 0 40%;
+    margin: 0;
+    max-width: 40%;
+  }
+}// Layout: right thumb
+.ta-efpe-section .efpe-item.right-thumb {
+  .ta-efpe-post {
+    display: flex;
+    align-items: flex-start;
+    flex-direction: row-reverse;
+  }
+
+  .eventful__item--thumbnail {
+    order: unset;
+    flex: 0 0 40%;
+    margin: 0;
+  }
+
+  .eventful__item__details {
+    text-align: right;
+    margin-right: 20px;
+  }
+}// Layout: overlay
+.ta-efpe-section .efpe-item.ta-overlay {
+  position: relative;
+  overflow: hidden;
+
+  &::after {
+    top: 0;
+    left: 0;
+    content: "";
+    width: 100%;
+    height: 100%;
+    background-color: #14141f;
+    opacity: 0.7;
+    position: absolute;
+  }
+
+  .eventful__item--thumbnail { margin-bottom: 0; }
+
+  .eventful__item__details {
+    position: absolute;
+    height: auto;
+    width: auto;
+    bottom: 0;
+    left: 0;
+    top: auto;
+    right: 0;
+    padding: 15px;
+    border-radius: 5px;
+    z-index: 2;
+
+    .eventful__item--title { color: #fff; }
+
+    .eventful__item__content p {
+      color: #fff;
+      margin-bottom: 10px;
+    }
+  }
+}// Video / audio embed
+.ta-efpe-section .ta-efpe-post-audio-thumb-area, .ta-efpe-section .ta-efpe-post-video-thumb-area {
+  position: relative;
+  padding-bottom: 56.25%;
+  height: 0;
+
+  iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+  }
+}
+
+.ta-efpe-section .ta-efpe-post .ta-efpe-post-video-thumb-area video {
+  width: 100%;
+  height: auto;
+}// Hover animations
+.ta-efpe-section .animated {
+  animation-duration: 1s;
+  animation-fill-mode: both;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+@keyframes fadeOut {
+  from { opacity: 1; }
+  to   { opacity: 0; }
+}
+.ta-efpe-section .ta-efpe-post .eventful_for_elementor_hover.fabdeIn { animation-name: fadeOut; }
+.ta-efpe-section .ta-efpe-post:hover .fabdeIn { animation-name: fadeIn; }
+
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translate3d(0, -100%, 0); }
+  to   { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+@keyframes fadeOutDown {
+  from { opacity: 1; }
+  to   { opacity: 0; transform: translate3d(0, 100%, 0); }
+}
+.ta-efpe-section .ta-efpe-post .eventful_for_elementor_hover.fabdeInDown { animation-name: fadeOutDown; }
+.ta-efpe-section .ta-efpe-post:hover .fabdeInDown { animation-name: fadeInDown; }
+
+@keyframes fadeInRight {
+  from { opacity: 0; transform: translate3d(100%, 0, 0); }
+  to   { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+@keyframes fadeOutRight {
+  from { opacity: 1; }
+  to   { opacity: 0; transform: translate3d(100%, 0, 0); }
+}
+.ta-efpe-section .ta-efpe-post .eventful_for_elementor_hover.fabdeInRight { animation-name: fadeOutRight; }
+.ta-efpe-section .ta-efpe-post:hover .fabdeInRight { animation-name: fadeInRight; }
+
+@keyframes fadeInLeft {
+  from { opacity: 0; transform: translate3d(-100%, 0, 0); }
+  to   { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+@keyframes fadeOutLeft {
+  from { opacity: 1; }
+  to   { opacity: 0; transform: translate3d(-100%, 0, 0); }
+}
+.ta-efpe-section .ta-efpe-post .eventful_for_elementor_hover.fabdeInLeft { animation-name: fadeOutLeft; }
+.ta-efpe-section .ta-efpe-post:hover .fabdeInLeft { animation-name: fadeInLeft; }
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translate3d(0, 100%, 0); }
+  to   { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+@keyframes fadeOutUp {
+  from { opacity: 1; }
+  to   { opacity: 0; transform: translate3d(0, -100%, 0); }
+}
+.ta-efpe-section .ta-efpe-post .eventful_for_elementor_hover.fabdeInUp { animation-name: fadeOutUp; }
+.ta-efpe-section .ta-efpe-post:hover .fabdeInUp { animation-name: fadeInUp; }
+
+@keyframes flipInX {
+  from { transform: perspective(400px) rotate3d(1, 0, 0, 90deg); animation-timing-function: ease-in; opacity: 0; }
+  40%  { transform: perspective(400px) rotate3d(1, 0, 0, -20deg); animation-timing-function: ease-in; }
+  60%  { transform: perspective(400px) rotate3d(1, 0, 0, 10deg); opacity: 1; }
+  80%  { transform: perspective(400px) rotate3d(1, 0, 0, -5deg); }
+  to   { transform: perspective(400px); }
+}
+@keyframes flipOutX {
+  from { transform: perspective(400px); }
+  30%  { transform: perspective(400px) rotate3d(1, 0, 0, -20deg); opacity: 1; }
+  to   { transform: perspective(400px) rotate3d(1, 0, 0, 90deg); opacity: 0; }
+}
+.ta-efpe-section .ta-efpe-post .eventful_for_elementor_hover.flipInX {
+  backface-visibility: visible !important;
+  animation-name: flipOutX;
+}
+.ta-efpe-section .ta-efpe-post:hover .flipInX {
+  backface-visibility: visible !important;
+  animation-name: flipInX;
+}
+
+@keyframes flipInY {
+  from { transform: perspective(400px) rotate3d(0, 1, 0, 90deg); animation-timing-function: ease-in; opacity: 0; }
+  40%  { transform: perspective(400px) rotate3d(0, 1, 0, -20deg); animation-timing-function: ease-in; }
+  60%  { transform: perspective(400px) rotate3d(0, 1, 0, 10deg); opacity: 1; }
+  80%  { transform: perspective(400px) rotate3d(0, 1, 0, -5deg); }
+  to   { transform: perspective(400px); }
+}
+@keyframes flipOutY {
+  from { transform: perspective(400px); }
+  30%  { transform: perspective(400px) rotate3d(0, 1, 0, -15deg); opacity: 1; }
+  to   { transform: perspective(400px) rotate3d(0, 1, 0, 90deg); opacity: 0; }
+}
+.ta-efpe-section .ta-efpe-post .eventful_for_elementor_hover.flipInY {
+  backface-visibility: visible !important;
+  animation-name: flipOutY;
+}
+.ta-efpe-section .ta-efpe-post:hover .flipInY {
+  backface-visibility: visible !important;
+  animation-name: flipInY;
+}
+
+@keyframes slideInUp {
+  from { transform: translate3d(0, 100%, 0); visibility: visible; }
+  to   { transform: translate3d(0, 0, 0); }
+}
+@keyframes slideOutUp {
+  from { transform: translate3d(0, 0, 0); }
+  to   { visibility: hidden; transform: translate3d(0, -100%, 0); }
+}
+.ta-efpe-section .ta-efpe-post .eventful_for_elementor_hover.slideInUp { animation-name: slideOutUp; }
+.ta-efpe-section .ta-efpe-post:hover .slideInUp { animation-name: slideInUp; }
+
+@keyframes slideInDown {
+  from { transform: translate3d(0, -100%, 0); visibility: visible; }
+  to   { transform: translate3d(0, 0, 0); }
+}
+@keyframes slideOutDown {
+  from { transform: translate3d(0, 0, 0); }
+  to   { visibility: hidden; transform: translate3d(0, 100%, 0); }
+}
+.ta-efpe-section .ta-efpe-post .eventful_for_elementor_hover.slideInDown { animation-name: slideOutDown; }
+.ta-efpe-section .ta-efpe-post:hover .slideInDown { animation-name: slideInDown; }
+
+@keyframes zoomIn {
+  from { opacity: 0; transform: scale3d(0.3, 0.3, 0.3); }
+  50%  { opacity: 1; }
+}
+@keyframes zoomOut {
+  from { opacity: 1; }
+  50%  { opacity: 0; transform: scale3d(0.3, 0.3, 0.3); }
+  to   { opacity: 0; }
+}
+.ta-efpe-section .ta-efpe-post .eventful_for_elementor_hover.zoomIn { animation-name: zoomOut; }
+.ta-efpe-section .ta-efpe-post:hover .zoomIn { animation-name: zoomIn; }
+
+@keyframes zoomInDown {
+  from { opacity: 0; transform: scale3d(0.1, 0.1, 0.1) translate3d(0, -1000px, 0); animation-timing-function: cubic-bezier(0.55, 0.055, 0.675, 0.19); }
+  60%  { opacity: 1; transform: scale3d(0.475, 0.475, 0.475) translate3d(0, 60px, 0); animation-timing-function: cubic-bezier(0.175, 0.885, 0.32, 1); }
+}
+@keyframes zoomOutDown {
+  40% { opacity: 1; transform: scale3d(0.475, 0.475, 0.475) translate3d(0, -60px, 0); animation-timing-function: cubic-bezier(0.55, 0.055, 0.675, 0.19); }
+  to  { opacity: 0; transform: scale3d(0.1, 0.1, 0.1) translate3d(0, 2000px, 0); animation-timing-function: cubic-bezier(0.175, 0.885, 0.32, 1); }
+}
+.ta-efpe-section .ta-efpe-post .eventful_for_elementor_hover.zoomInDown { animation-name: zoomOutDown; }
+.ta-efpe-section .ta-efpe-post:hover .zoomInDown { animation-name: zoomInDown; }
+
+@keyframes jackInTheBox {
+  from { opacity: 0; transform: scale(0.1) rotate(30deg); transform-origin: center bottom; }
+  50%  { transform: rotate(-10deg); }
+  70%  { transform: rotate(3deg); }
+  to   { opacity: 1; transform: scale(1); }
+}
+.ta-efpe-section .ta-efpe-post:hover .jackInTheBox { animation-name: jackInTheBox; }
+
+@keyframes rollIn {
+  from { opacity: 0; transform: translate3d(-100%, 0, 0) rotate3d(0, 0, 1, -120deg); }
+  to   { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+@keyframes rollOut {
+  from { opacity: 1; }
+  to   { opacity: 0; transform: translate3d(100%, 0, 0) rotate3d(0, 0, 1, 120deg); }
+}
+.ta-efpe-section .ta-efpe-post .eventful_for_elementor_hover.rollIn { animation-name: rollOut; }
+.ta-efpe-section .ta-efpe-post:hover .rollIn { animation-name: rollIn; }
+
+// Image Height "Fill card" (List and Minimal List, Style > Image): the image beside the text
+// runs the full height of the card instead of leaving empty space under it; it never gets
+// shorter than its own aspect ratio. The class comes from the widget (prefix_class), and
+// Auto has no rules, so each layout keeps its own sizing. Custom templates:
+.elementor-widget.efpe-list-img-fill .ta-efpe-section .efpe-item {
+  &.left-thumb,
+  &.right-thumb {
+    .ta-efpe-post {
+      align-items: stretch;
+    }
+
+    .ta-efpe-post > .eventful__item--thumbnail {
+      display: flex;
+    }
+
+    .eventful__item--thumbnail a {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+
+    // Width and height both resolve once the card is stretched, so the image's aspect-ratio
+    // (inline on lazy-loaded thumbnails) only sizes it while the card is being measured.
+    .eventful__item--thumbnail img {
+      width: 100%;
+      height: 100%;
+      object-fit: var(--efpe-list-img-fit, cover);
+    }
+  }
+}
+
+// Stack on Mobile (List and Minimal List, Template Styles): efpe-common.js adds
+// efpe-list-stacked to the widget while its list is no wider than the breakpoint. The image
+// then sits above the text at full width. These come after the Fill card rules (same
+// specificity), so stacking wins. Custom templates:
+.elementor-widget.efpe-list-stacked .ta-efpe-section .efpe-item {
+  &.left-thumb,
+  &.right-thumb {
+    .ta-efpe-post {
+      flex-direction: column;
+      align-items: stretch;
+    }
+
+    .ta-efpe-post > .eventful__item--thumbnail {
+      display: block;
+      flex: 0 0 auto;
+      width: 100%;
+      min-width: 0;
+      max-width: 100%;
+      height: auto;
+    }
+
+    .eventful__item__details {
+      margin-left: 0;
+      margin-right: 0;
+    }
+
+    .eventful__item--thumbnail a {
+      display: block;
+      height: auto;
+    }
+
+    .eventful__item--thumbnail img {
+      width: 100%;
+      height: auto;
+    }
+  }
+}
+
+.elementor-widget.efpe-list-stacked.efpe-list-stack-ratio-16-9 .ta-efpe-section .efpe-item .eventful__item--thumbnail img {
+  aspect-ratio: 16 / 9 !important;
+  object-fit: cover;
+}
+
+.elementor-widget.efpe-list-stacked.efpe-list-stack-ratio-3-2 .ta-efpe-section .efpe-item .eventful__item--thumbnail img {
+  aspect-ratio: 3 / 2 !important;
+  object-fit: cover;
+}
+
+.elementor-widget.efpe-list-stacked.efpe-list-stack-ratio-4-3 .ta-efpe-section .efpe-item .eventful__item--thumbnail img {
+  aspect-ratio: 4 / 3 !important;
+  object-fit: cover;
+}
+
+.elementor-widget.efpe-list-stacked.efpe-list-stack-ratio-1-1 .ta-efpe-section .efpe-item .eventful__item--thumbnail img {
+  aspect-ratio: 1 / 1 !important;
+  object-fit: cover;
+}
+
+.elementor-widget.efpe-list-stacked.efpe-list-stack-ratio-2-1 .ta-efpe-section .efpe-item .eventful__item--thumbnail img {
+  aspect-ratio: 2 / 1 !important;
+  object-fit: cover;
+}
+

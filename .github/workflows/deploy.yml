@@ -1,0 +1,46 @@
+name: Deploy to WordPress.org
+
+on:
+  push:
+    tags:
+      - '*.*.*'
+
+permissions:
+  contents: write
+
+jobs:
+  deploy:
+    name: Deploy
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Check versions match the tag
+        run: |
+          tag="$GITHUB_REF_NAME"
+          header=$(grep -m1 -E '^[[:space:]*]*Version:' eventful-for-elementor.php | awk '{print $NF}' | tr -d '\r')
+          constant=$(grep -m1 "define('EVENTFUL_ELEMENTOR_VERSION'" eventful-for-elementor.php | sed -E "s/.*'([^']+)'\).*/\1/" | tr -d '\r')
+          stable=$(grep -m1 -E '^Stable tag:' readme.txt | awk '{print $NF}' | tr -d '\r')
+          echo "tag=$tag header=$header constant=$constant stable=$stable"
+          if [ "$tag" != "$header" ] || [ "$tag" != "$constant" ] || [ "$tag" != "$stable" ]; then
+            echo "::error::Version mismatch: tag=$tag header=$header constant=$constant stable=$stable"
+            exit 1
+          fi
+
+      - name: Deploy to WordPress.org
+        id: deploy
+        uses: 10up/action-wordpress-plugin-deploy@stable
+        with:
+          generate-zip: true
+          dry-run: false
+        env:
+          SVN_USERNAME: ${{ secrets.SVN_USERNAME }}
+          SVN_PASSWORD: ${{ secrets.SVN_PASSWORD }}
+          SLUG: eventful-for-elementor
+
+      - name: Create draft GitHub release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: ${{ steps.deploy.outputs.zip-path }}
+          draft: true
+          generate_release_notes: true

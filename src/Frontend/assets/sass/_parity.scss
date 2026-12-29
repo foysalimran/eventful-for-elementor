@@ -1,0 +1,60 @@
+// Options brought over from Eventful. Every rule here is scoped to markup that is only
+// emitted when the matching option is switched on, so widgets using their previous
+// settings render exactly as before.
+
+// Section title.
+.ta-efpe-section .efpe-section-title {
+  margin: 0 0 30px;
+}
+
+// Live filter icons.
+.ta-efpe-section .efpe-filter-bar {
+  .fl_button input ~ div {
+    i,
+    img {
+      margin-right: 2px;
+    }
+  }
+}
+
+// Show / Hide Filter button.
+.ta-efpe-section .efpe-filter-section.efpe-show-hide-active {
+  .eventful_for_elementor_ex_filter_bar {
+    align-items: stretch;
+    gap: 10px;
+
+    .efpe_filter_wrapper {
+      flex: 1 1 auto;
+      margin-bottom: 0;
+    }
+  }
+
+  .efpe-filter-bar {
+    display: none;
+
+    &.active {
+      display: flex;
+      margin-bottom: 12px;
+    }
+  }
+}
+
+.ta-efpe-section .efpe_show_hide_filter {
+  flex: 0 0 auto;
+  align-self: flex-end;
+  min-height: 44px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 5px;
+  background-color: #222222;
+  color: #ffffff;
+  font-size: 14px;
+  line-height: 1;
+  cursor: pointer;
+  transition: all 0.3s;
+
+  &:hover {
+    background-color: #000000;
+    color: #ffffff;
+  }
+}

@@ -1,0 +1,280 @@
+.ta-efpe-section .efpe {
+  &_filter_wrapper {
+    margin-bottom: 16px;
+    width: 100%;
+
+    > .efpe-label {
+      display: inline-block;
+      margin-bottom: 6px;
+      font-weight: 600;
+    }
+  }
+
+  &-filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: -8px;
+
+    > .efpe-bar {
+      flex: 0 0 100%;
+      max-width: 100%;
+      box-sizing: border-box;
+      margin-bottom: 0;
+      padding-bottom: 3px;
+
+      .fl_radio,
+      .fl_checkbox {
+        display: inline-block;
+
+        label {
+          display: flex;
+          gap: 3px;
+          align-items: center;
+
+          input { margin-top: 1px; }
+        }
+      }
+
+      select {
+        width: 100% !important;
+        max-width: 100% !important;
+        font-size: 14px;
+        line-height: 1.5;
+        min-height: auto;
+        border: 1px solid #bbb;
+        border-radius: 3px;
+        border-right: 6px solid transparent;
+
+        &:focus { outline: none; }
+        &:focus-visible { outline: 2px solid #0015B5; outline-offset: 2px; }
+      }
+
+      label {
+        display: inline-block;
+        font-size: 18px;
+        font-weight: 400;
+        margin-right: 6px;
+        text-transform: capitalize;
+        margin-bottom: 10px;
+      }
+
+      p {
+        padding-bottom: 10px;
+        margin-bottom: 0;
+        font-size: 18px;
+        text-transform: capitalize;
+        line-height: 22px;
+        color: #5e5e5e;
+        font-weight: 400;
+      }
+
+      button {
+        font-size: 18px;
+        text-transform: uppercase;
+        font-weight: 700;
+        letter-spacing: 0.5px;
+        border-radius: 5px;
+        height: 50px;
+        padding: 0;
+        width: 100px;
+        line-height: 1;
+        background: #000000;
+        color: #fff;
+        border: none;
+
+        &:hover {
+          background: #000000;
+          color: #fff;
+        }
+      }
+    }// Filter button style
+    .efpe-filter-by.efpe-bar.fl_button,
+    .efpe-author-filter.efpe-bar.fl_button,
+    .efpe-custom-field-filter.efpe-bar.fl_button {
+      display: block;
+      margin: 0;
+
+      .fl_radio { display: inline-block; }
+
+      input ~ div {
+        padding: 4px 10px;
+        cursor: pointer;
+        border-radius: 3px;
+        font-size: 13px;
+        font-weight: 700;
+        border: 2px solid #bbb;
+        text-transform: uppercase;
+        text-align: center;
+        background: transparent;
+        display: flex;
+        align-items: center;
+        gap: 4px;
+        transition: all 0.2s;
+      }
+
+      input:checked ~ div {
+        background: #000000;
+        border-color: #000000;
+        color: #fff;
+        cursor: default;
+      }
+    }
+
+    .efpe-filter-by.efpe-bar.fl_checkbox label { display: block; }
+  }
+}// Order / sort bars (outside filter-bar, e.g. ex_filter_bar)
+.ta-efpe-section .efpe-order-by.efpe-bar.fl-btn, .ta-efpe-section .efpe-order.efpe-bar.fl-btn {
+  display: block;
+  margin: 0;
+
+  label {
+    display: inline-block;
+    font-size: 18px;
+    font-weight: 400;
+    margin-right: 6px;
+    text-transform: capitalize;
+    margin-bottom: 10px;
+  }
+
+  .fl_radio { display: inline-block; }
+
+  input ~ div {
+    padding: 4px 10px;
+    cursor: pointer;
+    border-radius: 3px;
+    font-size: 13px;
+    font-weight: 700;
+    border: 2px solid #bbb;
+    text-transform: uppercase;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+
+  input:checked ~ div {
+    background: #000000;
+    border-color: #000000;
+    color: #fff;
+    cursor: default;
+  }
+
+  select option { text-transform: capitalize; }
+}// Search / keyword bar
+.ta-efpe-section .efpe-ajax-search {
+  position: relative;
+  text-align: right;
+  line-height: 14px;
+
+  &.efpe-bar {
+    input {
+      background: #fff;
+      color: #5e5e5e;
+      height: 40px;
+      font-size: 14px;
+      border: 2px solid #bbb;
+      margin-left: 5px;
+    }
+  }
+}
+
+.ta-efpe-section .search_input_area {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  background-color: #fff;
+
+  i {
+    padding: 10px;
+    color: #666;
+    border-right: 1px solid #ddd;
+    font-size: 18px;
+  }
+
+  input.efpe-search-field {
+    padding: 10px;
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 16px;
+    line-height: 16px;
+  }
+}
+
+.ta-efpe-section .efpe-ajax-search.efpe-bar .search_input_area input.efpe-search-field:focus {
+  outline: none;
+  border-color: unset;
+}
+
+// The field itself has no outline, so the box around it shows keyboard focus.
+.ta-efpe-section .search_input_area:focus-within {
+  outline: 2px solid #0015B5;
+  outline-offset: 2px;
+}// Outer wrapper that holds search bar, advanced filter bar, and reset button
+.ta-efpe-section .efpe-filter-section {
+  width: 100%;
+  margin-bottom: 20px;
+  text-align: end;
+}// Search bar — now rendered above the advanced filter bar
+.ta-efpe-section .eventful_for_elementor_ex_filter_bar {
+  display: flex;
+  margin-bottom: 12px;
+
+  .efpe-order.efpe-bar.fl-btn {
+    p {
+      margin-bottom: 10px;
+      font-size: 18px;
+      text-transform: capitalize;
+      line-height: 22px;
+      color: #5e5e5e;
+      font-weight: 400;
+    }
+
+    .fl_radio {
+      margin: 0 8px 8px 0;
+    }
+  }
+}// Standalone reset button — shared between search and advanced filters
+.ta-efpe-section .efpe-filter-reset-wrap {
+  .reset_search_filter {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 0;
+    background: transparent;
+    border: unset;
+    border-radius: 0;
+    color: #666;
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+    line-height: 12px;
+    i { font-size: 12px; }
+  }
+}
+
+.ta-efpe-section .efpe-slider {
+  width: 50%;
+  display: inline-block;
+  margin-top: 15px;
+}
+
+.ta-efpe-section .fl_checkbox input { margin-right: 5px; }// ui-slider (price range etc.)
+.ta-efpe-section .ui-slider {
+  .ui-slider-handle {
+    position: absolute;
+    z-index: 2;
+    width: 1.2em;
+    height: 1.2em;
+    cursor: default;
+  }
+  .ui-slider-range {
+    position: absolute;
+    z-index: 1;
+    font-size: 0.7em;
+    display: block;
+    border: 0;
+    background-position: 0 0;
+  }
+}

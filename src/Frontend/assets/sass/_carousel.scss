@@ -1,0 +1,204 @@
+.efpe-carousel-wrapper, .ta-efpe-section .efpe-item .eventful__item--thumbnail {
+  position: relative;
+}
+
+.efpe-carousel-wrapper {
+  .efpe-events .efpe-item .ta-efpe-post { margin: 4px; }
+
+  .bottom_center.ta-efpe-carousel { padding-bottom: 72px; }
+
+  .efpe-button-next,
+  .efpe-button-prev {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: none;
+    background-size: auto;
+    font-size: 18px;
+    height: 33px;
+    width: 33px;
+    margin-top: 16px;
+    border: 1px solid #aaa;
+    text-align: center;
+    color: #aaa;
+    line-height: 31px;
+    transition: 0.5s;
+
+    &.top_right    { top: 0; right: 0; }
+    &.top_center   { top: 0; left: calc(50% + 5px); text-align: center; }
+    &.top_left     { top: 0; left: 0; text-align: center; }
+    &.bottom_right { bottom: 0; right: 0; top: auto; }
+    &.bottom_center { top: auto; bottom: 33px; left: calc(50% + 5px); text-align: center; }
+    &.bottom_left  { top: auto; bottom: 0; left: 0; }
+
+    &.vertically_center_outer {
+      top: 50%;
+      transform: translateY(-50%);
+      left: -40px;
+    }
+
+    &.vertical_center_inner_hover { opacity: 0; }
+  }
+
+  .efpe-button-prev {
+    &.top_right    { right: 42px; left: auto; }
+    &.bottom_right { right: 44px; left: auto; }
+    &.bottom_center,
+    &.top_center   { right: auto; left: calc(50% - 40px); }
+    &.vertical_center_inner_hover { right: auto; left: -35px; }
+  }
+
+  .efpe-button-next {
+    &.top_left,
+    &.bottom_left  { right: auto; left: 40px; }
+    &.vertically_center_outer,
+    &.vertical_center_inner_hover { right: -40px; left: auto; }
+  }
+
+  &:hover {
+    .efpe-button-next.vertical_center_inner_hover { right: 10px; opacity: 1; }
+    .efpe-button-prev.vertical_center_inner_hover { left: 10px; opacity: 1; }
+  }
+
+  .efpe-button-next.swiper-button-next .fab,
+  .efpe-button-prev.swiper-button-prev .fab { line-height: 31px; }
+
+  .efpe-button-next.swiper-button-next:hover,
+  .efpe-button-prev.swiper-button-prev:hover {
+    background: #000000;
+    color: #fff;
+  }
+
+  .swiper-pagination-bullets.dots .swiper-pagination-bullet {
+    width: 11px;
+    height: 11px;
+    // Swiper dims inactive bullets with opacity alone (its default bullet colour is
+    // black at 0.2). Forcing opacity:1 without giving inactive bullets their own
+    // colour made every dot solid black, so the active one was indistinguishable.
+    // Matches the shortcode carousel's inactive dot colour; the widget's
+    // "Pagination > Color" control overrides this via a higher-specificity selector.
+    opacity: 1;
+    background: #cccccc;
+  }
+
+  // Inactive numbers: white on #6B6B6B is 5.3:1 (WCAG AA); it was #aaa (2.3:1). The active
+  // number (white on Active Color, #000 by default) is unchanged.
+  .swiper-pagination-bullets.number .swiper-pagination-bullet {
+    margin: 3px;
+    background: #6b6b6b;
+    padding: 5px 10px;
+    border-radius: 0;
+    opacity: 1;
+    height: 34px;
+    color: #fff;
+    width: auto;
+    min-width: 34px;
+    display: inline-block;
+    font-size: 14px;
+    text-align: center;
+  }
+
+  .swiper-pagination-bullets.number .swiper-pagination-bullet-active,
+  .swiper-pagination-bullets.number.swiper-pagination-bullets-dynamic .swiper-pagination-bullet {
+    background-color: #55acee;
+  }
+
+  .swiper-pagination-bullets.number.swiper-pagination-bullets-dynamic .swiper-pagination-bullet {
+    width: 34px;
+    background-color: #6b6b6b;
+  }
+
+  .swiper-container-cube .swiper-slide,
+  .swiper-container-fade .swiper-slide,
+  .swiper-container-flip .swiper-slide { display: flex; }
+
+  &.eventful_for_elementor_same_height .swiper-slide {
+    height: auto;
+    padding-bottom: 5px;
+
+    .efpe-item .ta-efpe-post { height: 100%; }
+  }
+
+  // Inactive slides are set back by scale only: dimming them took the meta text
+  // below the WCAG AA contrast ratio.
+  &.center .swiper-slide.efpe-item {
+    transform: scale(0.9);
+    transition: 0.22s;
+
+    &.swiper-slide-active { transform: scale(1.1); }
+  }
+}
+
+.eventful_for_elementor_same_height .item {
+  height: auto;
+  padding-bottom: 5px;
+
+  .efpe-item .ta-efpe-post { height: 100%; }
+}
+
+.ta-efpe-section .efpe-events {
+  .swiper-pagination-bullets.dots .swiper-pagination-bullet-active,
+  .swiper-pagination-bullets.number .swiper-pagination-bullet-active {
+    background: #000000;
+  }
+}
+
+.ta-efpe-section .swiper-lazy-preloader-black { --swiper-preloader-color: #888; }
+
+.ta-efpe-section .swiper-container.ta-efpe-carousel {
+  // Kept in variables so vertically centred arrows can centre on the slides.
+  --efpe-carousel-pt: 60px;
+  --efpe-carousel-pb: 60px;
+  padding-top: var(--efpe-carousel-pt);
+  padding-bottom: var(--efpe-carousel-pb);
+}
+
+.ta-efpe-section .ticker .swiper-container.ta-efpe-carousel.top_right {
+  --efpe-carousel-pt: 0px;
+  --efpe-carousel-pb: 0px;
+}
+
+.ta-efpe-section .efpe-filter-bar ~ .efpe-events .swiper-container.ta-efpe-carousel { --efpe-carousel-pt: 0px; }
+
+// The top padding is the space for top-positioned arrows. Without them (arrows
+// centred, at the bottom, or hidden) it was an empty band above the slides.
+.ta-efpe-section .swiper-container.ta-efpe-carousel:where(:not(:has(> .efpe-button-next:is(.top_right, .top_center, .top_left)))) {
+  --efpe-carousel-pt: 0px;
+}
+
+// Centre against the slides' box, not the whole section (which also holds the
+// title and filter bar). .efpe-events sits outside the carousel's overflow, so
+// "outer" arrows are still not clipped.
+// "vertically_center_inner" is not an option value, but such data exists and
+// relied on Swiper's centred defaults, so it is centred here too.
+.ta-efpe-section .efpe-events:has(> .ta-efpe-carousel > .efpe-button-next:is(.vertically_center_outer, .vertical_center_inner, .vertical_center_inner_hover, .vertically_center_inner)) {
+  position: relative;
+}
+
+.ta-efpe-section .ta-efpe-carousel > :is(.efpe-button-next, .efpe-button-prev):is(.vertically_center_outer, .vertical_center_inner, .vertical_center_inner_hover, .vertically_center_inner) {
+  top: calc(50% + (var(--efpe-carousel-pt, 0px) - var(--efpe-carousel-pb, 0px)) / 2);
+  margin-top: 0;
+  transform: translateY(-50%);
+}
+
+.ta-efpe-section .bx-viewport .efpe-item { margin-bottom: 10px; }
+
+// Guard: third-party (Elementor nested-carousel) rules targeting
+// .swiper / .swiper-container:not(initialized) clip our wrapper.
+.ta-efpe-carousel > .swiper-wrapper {
+  overflow: visible;
+  gap: 0;
+}
+
+.ta-efpe-carousel {
+  overflow: hidden;
+}
+
+// ── Slider ────────────────────────────────────────────────────────────────────────────────
+// One event per slide, so the image spans the slide rather than a card-sized column. Capped
+// in height so a tall portrait image cannot push the slide past a screenful.
+.efpe-slider-wrapper .efpe-events .eventful__item--thumbnail img {
+  width: 100%;
+  max-height: 600px;
+  object-fit: cover;
+}

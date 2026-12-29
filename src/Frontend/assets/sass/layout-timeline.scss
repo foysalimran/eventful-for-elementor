@@ -1,0 +1,161 @@
+// Styles for the Timeline widget only: compiled to css/eventful.timeline.css, which only that
+// widget loads (EventfulAssets). Loaded after eventful.main.css, as when this was part of it.
+
+// ── Timeline ──────────────────────────────────────────────────────────────────────────────
+// The vertical timeline, Style 01: events alternate either side of a centre line, which
+// fills as the page scrolls (timeline-scripts.js sets --timeline-progress). Eventful
+// reserves the horizontal timeline and Styles 02-05 for Pro, so neither is styled here.
+.efpe-timeline-wrapper {
+  .layout_timeline {
+    position: relative;
+
+    // Full-height track.
+    &::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 50%;
+      bottom: 0;
+      transform: translateX(-50%);
+      width: var(--timeline_line_thickness, 5px);
+      // Track Color; empty keeps the grey it always had.
+      background-color: var(--timeline_track_color, #e0e0e0);
+      z-index: 0;
+      border-radius: 4px;
+    }
+
+    // Scroll-driven fill; the height is set by efpe-common.js.
+    &::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 50%;
+      width: var(--timeline_line_thickness, 5px);
+      height: var(--timeline-progress, 0%);
+      transform: translateX(-50%);
+      background-color: var(--timeline_line_color, #1e1e2f);
+      z-index: 1;
+      transition: height 0.12s linear;
+      will-change: height;
+      border-radius: 4px;
+    }
+
+    .timeline-month-separator {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      z-index: 3;
+      padding: 24px 0 8px;
+
+      span {
+        background-color: var(--date_badge_color, #1e1e2f);
+        color: #ffffff;
+        padding: 8px 22px;
+        border-radius: 20px;
+        font-size: 14px;
+        font-weight: 600;
+        letter-spacing: 0.5px;
+        line-height: 1.4;
+        display: inline-block;
+      }
+    }
+
+    .timeline_layout {
+      position: relative;
+      width: 100%;
+      display: flex;
+      padding-bottom: var(--margin_between_event, 30px);
+
+      // Connector between the card and the dot.
+      &::before {
+        content: "";
+        position: absolute;
+        top: 30px;
+        height: 2px;
+        background-color: var(--event_dot_color, #e0e0e0);
+        z-index: 1;
+      }
+
+      // Dot on the line.
+      &::after {
+        content: "";
+        position: absolute;
+        top: 22px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 16px;
+        height: 16px;
+        border-radius: 50%;
+        background-color: var(--event_dot_color, #1e1e2f);
+        border: 3px solid #ffffff;
+        box-shadow: 0 0 0 2px var(--event_dot_color, #1e1e2f);
+        z-index: 2;
+      }
+
+      &.timeline-left {
+        padding-right: calc(50% + 30px);
+
+        &::before {
+          right: calc(50% + 8px);
+          width: 22px;
+        }
+      }
+
+      &.timeline-right {
+        padding-left: calc(50% + 30px);
+
+        &::before {
+          left: calc(50% + 8px);
+          width: 22px;
+        }
+      }
+
+      > * {
+        width: 100%;
+      }
+    }
+
+    @media screen and (max-width: 768px) {
+
+      &::before,
+      &::after {
+        left: 24px;
+        right: auto;
+        transform: none;
+      }
+
+      .timeline_layout {
+        padding-left: 50px !important;
+        padding-right: 0 !important;
+
+        &.timeline-right {
+          margin-top: 0;
+        }
+
+        &::before {
+          left: 26px !important;
+          right: auto !important;
+          width: 24px !important;
+          top: 30px !important;
+          bottom: auto !important;
+        }
+
+        &::after {
+          left: 18px;
+          right: auto;
+          top: 22px;
+          bottom: auto;
+          transform: none;
+        }
+      }
+    }
+  }
+}
+
+// Timeline "Fill on Scroll" off: no fill over the track (the switch adds
+// efpe-timeline-fill-yes to the widget when on, the default).
+.elementor-widget-eventful-event-timeline-widget:not(.efpe-timeline-fill-yes) .efpe-timeline-wrapper .layout_timeline::after {
+  display: none;
+}

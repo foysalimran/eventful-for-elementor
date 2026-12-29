@@ -1,0 +1,2638 @@
+# Copyright (C) 2026 Eventful for Elementor
+# This file is distributed under the same license as the Eventful for Elementor package.
+msgid ""
+msgstr ""
+"Project-Id-Version: Eventful for Elementor\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-27 04:12+0000\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-KeywordsList: __;_e;_ex:1,2c;_n:1,2;_n_noop:1,2;_nx:1,2,4c;_nx_noop:1,2,3c;_x:1,2c;esc_attr__;esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: *.js\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/Admin/Admin.php:94
+msgid "Eventful"
+msgstr ""
+
+#: src/Admin/Admin.php:135, src/Includes/EventfulForElementor.php:324, src/Includes/EventfulForElementor.php:341, src/Includes/EventfulForElementor.php:358
+msgid "Eventful For Elementor"
+msgstr ""
+
+#: src/Admin/Admin.php:146
+msgid "Upgrade To Pro!"
+msgstr ""
+
+#: src/Admin/Admin.php:150
+msgid "Upgrade To Pro! 👑"
+msgstr ""
+
+#: src/Admin/Admin.php:161
+msgid "Settings"
+msgstr ""
+
+#: src/Admin/Admin.php:162
+msgid "Support"
+msgstr ""
+
+#: src/Admin/Admin.php:165
+msgid "Go Pro!"
+msgstr ""
+
+#: src/Admin/Admin.php:183, src/Admin/HelpPage/Help.php:764
+msgid "Live Demo"
+msgstr ""
+
+#. translators: %s: layout name, for example "Eventful Masonry".
+#: src/Admin/Admin.php:236
+msgid "%s is a Pro layout. Upgrade to Eventful Pro for Elementor to use it, along with the rest of the Pro layouts."
+msgstr ""
+
+#: src/Admin/Admin.php:244
+msgid "Go Pro"
+msgstr ""
+
+#: src/Admin/Admin.php:259
+msgid "Eventful Masonry"
+msgstr ""
+
+#: src/Admin/Admin.php:263, src/Admin/Widgets/eventful-event-list-placeholder.php:52
+msgid "Eventful List"
+msgstr ""
+
+#: src/Admin/Admin.php:267
+msgid "Eventful Table"
+msgstr ""
+
+#: src/Admin/Admin.php:271
+msgid "Eventful Accordion"
+msgstr ""
+
+#: src/Admin/Admin.php:275
+msgid "Eventful Calendar"
+msgstr ""
+
+#: src/Frontend/Frontend.php:109, src/Frontend/Frontend.php:187, src/Frontend/Frontend.php:246, src/Frontend/Frontend.php:304, src/Frontend/Helpers/EventfulForElementorLiveFilter.php:236, src/Frontend/Helpers/EventfulForElementorLiveFilter.php:839
+msgid "Missing widget settings."
+msgstr ""
+
+#. translators: 1: Plugin name, 2: Required plugin name
+#: src/Includes/EventfulForElementor.php:323
+msgid "\"%1$s\" requires \"%2$s\" to be installed and activated"
+msgstr ""
+
+#: src/Includes/EventfulForElementor.php:325, src/Includes/EventfulForElementor.php:342
+msgid "Elementor"
+msgstr ""
+
+#. translators: 1: Plugin name, 2: Required plugin name, 3: Required version number
+#. translators: 1: Plugin name, 2: Required software name (PHP), 3: Required version number
+#: src/Includes/EventfulForElementor.php:340, src/Includes/EventfulForElementor.php:357
+msgid "\"%1$s\" requires \"%2$s\" version %3$s or greater"
+msgstr ""
+
+#: src/Includes/EventfulForElementor.php:359
+msgid "PHP"
+msgstr ""
+
+#: src/Includes/EventfulForElementor.php:412
+msgid "Eventful For Elementor plugin requires installing The Events Calendar or Eventful"
+msgstr ""
+
+#: src/Includes/EventfulForElementor.php:413
+msgid "Install and activate The Events Calendar, or Eventful (which can also run your calendar on its own), to start using all of Eventful For Elementor plugin’s features."
+msgstr ""
+
+#: src/Includes/EventfulForElementor.php:414
+msgid "Install The Events Calendar"
+msgstr ""
+
+#: src/Includes/EventfulForElementor.php:415
+msgid "Install Eventful"
+msgstr ""
+
+#: src/Includes/EventfulForElementor.php:400
+msgid "Eventful For Elementor needs The Events Calendar or Eventful"
+msgstr ""
+
+#: src/Includes/EventfulForElementor.php:401
+msgid "Activate The Events Calendar or Eventful to start using all of Eventful For Elementor plugin’s features."
+msgstr ""
+
+#: src/Includes/EventfulForElementor.php:403, src/Includes/EventfulForElementor.php:394
+msgid "Activate The Events Calendar"
+msgstr ""
+
+#: src/Includes/EventfulForElementor.php:406
+msgid "Activate Eventful"
+msgstr ""
+
+#: src/Includes/EventfulForElementor.php:391
+msgid "Eventful For Elementor has no events to show"
+msgstr ""
+
+#: src/Includes/EventfulForElementor.php:392
+msgid "Eventful is set to use The Events Calendar, which is not active. Activate The Events Calendar, or move your events into Eventful (Eventful > Migration)."
+msgstr ""
+
+#: src/Admin/Helpers/SetupSignup.php:59
+msgid "Sending…"
+msgstr ""
+
+#: src/Admin/Helpers/SetupSignup.php:60
+msgid "You are on the list. The first email is on its way."
+msgstr ""
+
+#: src/Admin/Helpers/SetupSignup.php:61, src/Admin/Helpers/SetupSignup.php:112
+msgid "We could not sign you up just now. Please try again later."
+msgstr ""
+
+#: src/Admin/Helpers/SetupSignup.php:62
+msgid "Close"
+msgstr ""
+
+#: src/Admin/Helpers/SetupSignup.php:64
+msgid "Get Eventful setup tips by email"
+msgstr ""
+
+#: src/Admin/Helpers/SetupSignup.php:65
+msgid "A few short emails over two weeks with the settings that matter most, then Eventful news and offers now and then. Unsubscribe any time."
+msgstr ""
+
+#: src/Admin/Helpers/SetupSignup.php:69
+msgid "Email address"
+msgstr ""
+
+#: src/Admin/Helpers/SetupSignup.php:73
+msgid "Send me the tips"
+msgstr ""
+
+#: src/Admin/Helpers/SetupSignup.php:77
+msgid "Only this email address is sent, to wpeventful.com."
+msgstr ""
+
+#: src/Admin/Helpers/SetupSignup.php:78
+msgid "Privacy policy"
+msgstr ""
+
+#: src/Admin/Helpers/SetupSignup.php:78
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: src/Admin/Helpers/SetupSignup.php:82
+msgid "No thanks, don't show this again"
+msgstr ""
+
+#: src/Admin/Helpers/SetupSignup.php:101
+msgid "Please enter a valid email address."
+msgstr ""
+
+#: src/Admin/Helpers/SetupSignup.php:136
+msgid "You are not allowed to do this."
+msgstr ""
+
+#. translators: 1: Plugin name, 2: Link to the plugin's review page
+#: src/Admin/HelpPage/Help.php:96
+msgid "Enjoying %1$s? Please leave us a %2$s rating. It really helps!"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:97
+msgid "Eventful for Elementor"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:138
+msgid "Turn each Eventful widget on or off. Widgets you turn off are hidden from the Elementor panel."
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:168
+msgid "Grid"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:169
+msgid "Responsive multi-column event grid with live filters, search and ready-made designs."
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:178, src/Admin/Widgets/Options/EventfulForElementorCarousel.php:15, src/Admin/Widgets/Options/EventfulForElementorStyleCarousel.php:14
+msgid "Carousel"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:179
+msgid "Touch-friendly event carousel with autoplay, arrows, dots and per-device columns."
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:188
+msgid "Slider"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:189
+msgid "One event per slide with a full-width image. Great for hero sections and featured events."
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:198
+msgid "Minimal List"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:199
+msgid "Compact event rows with the image beside the details, plus four ready-made designs."
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:208, src/Admin/Widgets/Options/EventfulForElementorTimeline.php:19
+msgid "Timeline"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:209
+msgid "Events alternate along a centre line that fills as visitors scroll, with month labels."
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:220
+msgid "Masonry"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:221
+msgid "Staggered masonry layout for event cards of different heights."
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:231
+msgid "List"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:232
+msgid "Full-width event list with the image on the left or right of the details."
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:242
+msgid "Table"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:243
+msgid "Events in a clean table, ideal for schedules and agendas."
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:253
+msgid "Accordion"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:254
+msgid "Expandable event rows that reveal the details on click."
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:264
+msgid "Calendar"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:265
+msgid "Month, week and agenda calendar views for your events."
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:295, src/Admin/HelpPage/Help.php:296, src/Admin/HelpPage/Help.php:684
+msgid "Recommended"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:302, src/Admin/HelpPage/Help.php:303, src/Admin/HelpPage/Help.php:690
+msgid "Lite vs Pro"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:310, src/Admin/HelpPage/Help.php:311
+msgid "Get Help"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:491
+msgid "Install Now"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:483
+msgid "Activate"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:499
+msgid "More Details"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:531
+msgid "Version:"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:540
+msgid "+ Active Installations"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:548
+msgid "Last Updated:"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:549
+msgid "ago"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:670
+msgid "Widgets"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:677
+msgid "Get Started"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:696
+msgid "Pro Plugins"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:704
+msgid "🚀 Upgrade to Pro"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:720
+msgid "Welcome to Eventful for Elementor!"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:722
+msgid "Thank you for installing Eventful for Elementor! Watch this video to get started with the plugin."
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:727
+msgid "YouTube Channel"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:768
+msgid "Upgrade To Pro"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:779
+msgid "Documentation"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:781
+msgid "Explore everything Eventful for Elementor can do in our detailed documentation."
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:788
+msgid "Technical Support"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:790
+msgid "For personalized assistance, reach out to our skilled support team for prompt help."
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:797
+msgid "Hire Us!"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:799
+msgid "We are available for freelance work for any WordPress, React, NextJS projects. Click to contact us."
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:850
+msgid "FEATURES"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:851
+msgid "Lite"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:852
+msgid "PRO"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:857
+msgid "All Free Version Features"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:863
+msgid "Event Layout Widgets (Grid, Carousel, Slider, Minimal List, Timeline, Masonry, List, Table, Accordion, Calendar)"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:864, src/Admin/HelpPage/Help.php:872, src/Admin/HelpPage/Help.php:881, src/Admin/HelpPage/Help.php:889, src/Admin/HelpPage/Help.php:923, src/Admin/HelpPage/Help.php:931, src/Admin/HelpPage/Help.php:965, src/Admin/HelpPage/Help.php:979, src/Admin/HelpPage/Help.php:989, src/Admin/HelpPage/Help.php:1039
+msgid "New"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:871
+msgid "Timeline Layout Styles (Vertical Style 01-05, Horizontal Timeline)"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:873, src/Admin/HelpPage/Help.php:899, src/Admin/HelpPage/Help.php:907, src/Admin/HelpPage/Help.php:915, src/Admin/HelpPage/Help.php:949, src/Admin/HelpPage/Help.php:957, src/Admin/HelpPage/Help.php:966, src/Admin/HelpPage/Help.php:1079
+msgid "Hot"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:880
+msgid "Timeline Customization (Date Badge Color, Line Thickness & Color, Event Dot Color, Month/Year Separator)"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:888
+msgid "Pre-made Templates for Quick Setup"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:898
+msgid "Filter By Event Types (Latest, Featured)"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:906
+msgid "Events View By (Upcoming, Past, All)"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:909
+msgid "Upcoming Only"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:910
+msgid "All options"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:914
+msgid "Filter Order By (ID, Title, Event Start Date, Slug, Random, ASC, DESC)"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:922, src/Admin/Widgets/Options/EventfulForElementorLayout.php:132
+msgid "Hide Free Events"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:930, src/Admin/Widgets/Options/EventfulForElementorLayout.php:142
+msgid "Hide Events Without Featured Images"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:937
+msgid "Advanced Live Search & Sort By Keyword"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:942
+msgid "Advanced Live Filter By Category & Tags"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:948
+msgid "Advanced Live Filter By Venue, Organizer & Event Type (Time Based)"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:956
+msgid "Filter By Timeframe & Month"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:964
+msgid "Ajax Live Filter Type (Button, Dropdown, Radio, Checkbox)"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:972
+msgid "Filter by Event Date & Time Range"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:978
+msgid "Show / Hide Filter Button & Reset Button"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:988
+msgid "Section Title (Text, HTML Tag, Color, Alignment, Margin)"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:995
+msgid "Event Item Same Height"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:1000
+msgid "Event Item Border, Radius, Box Shadow, Background, Inner Padding, etc."
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:1005
+msgid "Event Content Position (Default, Right, Left, Overlay)"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:1010
+msgid "List Layout Image Position (Left, Right)"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:1015
+msgid "Event Image Custom Dimensions and Retina Ready Supported"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:1020
+msgid "Enable Event Image Lazy Load"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:1025
+msgid "Replace Default/Featured Event Image with First Resource (Image, Video, Audio)"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:1030
+msgid "Zoom In, Zoom Out, and Grayscale Modes for Event Images"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:1038
+msgid "Sortable Event Elements (Drag & Drop Ordering)"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:1045
+msgid "Event Title (HTML Tag, Character Limit, Alignment, Margin)"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:1050
+msgid "Event Meta (Venue, Price, Event Time, Organizer, Taxonomy, Series Archive)"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:1055
+msgid "Event Meta Icons"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:1060
+msgid "Event Meta Styles (Separator, Alignment, Margin)"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:1065
+msgid "Event Content (Display Type, Limit, Strip Tags, Ellipsis)"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:1070
+msgid "Event Read More Button (Type, Label, Color, Border, Padding)"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:1078
+msgid "Social Share (Facebook, Twitter, LinkedIn, Email, WhatsApp, Pinterest, Instagram, etc.)"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:1085
+msgid "Social Share (Icon Shape, Alignment)"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:1090
+msgid "Social Share Custom Colors, Border & Margin"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:1097
+msgid "Pagination Type (Load More, Ajax Number, Infinite Scroll, No Ajax)"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:1102
+msgid "Separate Mobile Pagination Type"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:1107
+msgid "Pagination Settings (Color, Alignment, Items Per Page, etc.)"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:1114
+msgid "Carousel Mode (Standard, Center, Ticker, Multi Row)"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:1119
+msgid "Powerful Carousel Settings (AutoPlay, AutoPlay Speed, Carousel Speed, Pause on Hover, Infinite Loop, Direction, etc.)"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:1124
+msgid "Carousel Transition Effect (Slide, Fade, Coverflow, Cube, Flip)"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:1129
+msgid "Navigation Arrows Positions"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:1134
+msgid "Navigation Arrows Icon Variants"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:1139
+msgid "Navigation & Pagination Styling (Color, Border, Radius, Icon Size, Preloader)"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:1144
+msgid "Adaptive Carousel Height, Tab & Key Navigation, Touch Swipe, Mouse Drag, Mouse Wheel"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:1151
+msgid "Detail Page Link Type, Target & Nofollow"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:1158
+msgid "Advanced Typography for All Elements (800+ Google Fonts)"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:1163
+msgid "Elementor Global Colors & Fonts"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:1170
+msgid "Drag & Drop Elementor Widgets"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:1175
+msgid "Events Schema SEO Support"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:1180
+msgid "Multilingual Ready (Polylang)"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:1185
+msgid "RTL Language Support"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:1194
+msgid "Upgrade To PRO & Enjoy Advanced Features!"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:1196
+msgid "Site owners are already using Eventful for Elementor to build beautiful event showcases with The Events Calendar, why won’t you!"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:1201
+msgid "Upgrade to Pro Now!"
+msgstr ""
+
+#. translators: %s: Refund policy link
+#: src/Admin/HelpPage/Help.php:1206
+msgid "14-Day No-Questions-Asked %s"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:1206
+msgid "Refund Policy"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:1209
+msgid "See All Features"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:1210
+msgid "Pro Live Demo"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:1217
+msgid "NO NEED TO TAKE OUR WORD FOR IT"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:1218
+msgid "Our Users Love Eventful for Elementor!"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:1224
+msgid "This plugin was exactly what my client needed. We found a bug initially, and it was addressed in less than a week. Very happy with this plugin and the developers!"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:1229, src/Admin/HelpPage/Help.php:1232
+msgid "ccarmical"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:1241
+msgid "Love this product. Simple, Easy to use, and packed with functionality!"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:1246, src/Admin/HelpPage/Help.php:1249
+msgid "constitutional294"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:1258
+msgid "Great plugin at a killer price. It does the basic job easily and customization features go deep. Really fast customer support also noteworthy.Thanks!"
+msgstr ""
+
+#: src/Admin/HelpPage/Help.php:1263, src/Admin/HelpPage/Help.php:1266
+msgid "Albertmargeli"
+msgstr ""
+
+#: src/Admin/Migration/EventfulForElementorMigration.php:218, src/Admin/Widgets/Options/EventfulForElementorLayout.php:475
+msgid "All"
+msgstr ""
+
+#: src/Admin/Widgets/eventful-event-carousel.php:37
+msgid "Eventful Carousel"
+msgstr ""
+
+#: src/Admin/Widgets/eventful-event-grid.php:36
+msgid "Eventful Grid"
+msgstr ""
+
+#: src/Admin/Widgets/eventful-event-list-placeholder.php:30
+msgid "Eventful List (Pro)"
+msgstr ""
+
+#: src/Admin/Widgets/eventful-event-list-placeholder.php:67
+msgid "The List widget is part of Eventful Pro; switch to Grid or upgrade."
+msgstr ""
+
+#: src/Admin/Widgets/eventful-event-list-placeholder.php:80
+msgid "See Eventful Pro"
+msgstr ""
+
+#: src/Admin/Widgets/eventful-event-minimal-list.php:44
+msgid "Eventful Minimal List"
+msgstr ""
+
+#: src/Admin/Widgets/eventful-event-slider.php:46
+msgid "Eventful Slider"
+msgstr ""
+
+#: src/Admin/Widgets/eventful-event-timeline.php:46
+msgid "Eventful Timeline"
+msgstr ""
+
+#. translators: %s: event title.
+#: src/Frontend/Helpers/EventfulForElementorFunctions.php:1515
+msgid "about %s"
+msgstr ""
+
+#: src/Frontend/Helpers/EventfulForElementorLiveFilter.php:286
+msgid "Yesterday"
+msgstr ""
+
+#: src/Frontend/Helpers/EventfulForElementorLiveFilter.php:287, src/Frontend/Helpers/EventfulForElementorPremade.php:772
+msgid "Today"
+msgstr ""
+
+#: src/Frontend/Helpers/EventfulForElementorLiveFilter.php:288
+msgid "Today and Onwards"
+msgstr ""
+
+#: src/Frontend/Helpers/EventfulForElementorLiveFilter.php:289
+msgid "This Week"
+msgstr ""
+
+#: src/Frontend/Helpers/EventfulForElementorLiveFilter.php:290
+msgid "Next Week"
+msgstr ""
+
+#: src/Frontend/Helpers/EventfulForElementorLiveFilter.php:291
+msgid "Upcoming Weekend"
+msgstr ""
+
+#: src/Frontend/Helpers/EventfulForElementorLiveFilter.php:292
+msgid "This Month"
+msgstr ""
+
+#: src/Frontend/Helpers/EventfulForElementorLiveFilter.php:293
+msgid "Next Month"
+msgstr ""
+
+#: src/Frontend/Helpers/EventfulForElementorLiveFilter.php:294
+msgid "This Year"
+msgstr ""
+
+#: src/Frontend/Helpers/EventfulForElementorLiveFilter.php:295
+msgid "Last Week"
+msgstr ""
+
+#: src/Frontend/Helpers/EventfulForElementorLiveFilter.php:296
+msgid "Last Month"
+msgstr ""
+
+#: src/Frontend/Helpers/EventfulForElementorLiveFilter.php:297
+msgid "Last Year"
+msgstr ""
+
+#: src/Frontend/Helpers/EventfulForElementorLiveFilter.php:300
+msgid "January"
+msgstr ""
+
+#: src/Frontend/Helpers/EventfulForElementorLiveFilter.php:301
+msgid "February"
+msgstr ""
+
+#: src/Frontend/Helpers/EventfulForElementorLiveFilter.php:302
+msgid "March"
+msgstr ""
+
+#: src/Frontend/Helpers/EventfulForElementorLiveFilter.php:303
+msgid "April"
+msgstr ""
+
+#: src/Frontend/Helpers/EventfulForElementorLiveFilter.php:304
+msgid "May"
+msgstr ""
+
+#: src/Frontend/Helpers/EventfulForElementorLiveFilter.php:305
+msgid "June"
+msgstr ""
+
+#: src/Frontend/Helpers/EventfulForElementorLiveFilter.php:306
+msgid "July"
+msgstr ""
+
+#: src/Frontend/Helpers/EventfulForElementorLiveFilter.php:307
+msgid "August"
+msgstr ""
+
+#: src/Frontend/Helpers/EventfulForElementorLiveFilter.php:308
+msgid "September"
+msgstr ""
+
+#: src/Frontend/Helpers/EventfulForElementorLiveFilter.php:309
+msgid "October"
+msgstr ""
+
+#: src/Frontend/Helpers/EventfulForElementorLiveFilter.php:310
+msgid "November"
+msgstr ""
+
+#: src/Frontend/Helpers/EventfulForElementorLiveFilter.php:311
+msgid "December"
+msgstr ""
+
+#: src/Frontend/Helpers/EventfulForElementorLiveFilter.php:314, src/Frontend/Helpers/EventfulForElementorPremade.php:760
+msgid "Upcoming"
+msgstr ""
+
+#: src/Frontend/Helpers/EventfulForElementorLiveFilter.php:315
+msgid "Past"
+msgstr ""
+
+#: src/Frontend/Helpers/EventfulForElementorLiveFilter.php:1007
+msgid "Author"
+msgstr ""
+
+#: src/Frontend/Helpers/EventfulForElementorLiveFilter.php:1216, src/Admin/Widgets/Options/EventfulForElementorLayout.php:246
+msgid "Search..."
+msgstr ""
+
+#: src/Frontend/Helpers/EventfulForElementorLiveFilter.php:1243
+msgid "Category"
+msgstr ""
+
+#: src/Frontend/Helpers/EventfulForElementorLiveFilter.php:1244
+msgid "Tag"
+msgstr ""
+
+#: src/Frontend/Helpers/EventfulForElementorLiveFilter.php:1245, src/Frontend/Helpers/EventfulForElementorLiveFilter.php:1247, src/Admin/Widgets/Options/EventfulForElementorContents.php:440, src/Admin/Widgets/Options/EventfulForElementorContents.php:496
+msgid "Venue"
+msgstr ""
+
+#: src/Frontend/Helpers/EventfulForElementorLiveFilter.php:1246, src/Frontend/Helpers/EventfulForElementorLiveFilter.php:1248, src/Admin/Widgets/Options/EventfulForElementorContents.php:441, src/Admin/Widgets/Options/EventfulForElementorContents.php:601
+msgid "Organizer"
+msgstr ""
+
+#: src/Frontend/Helpers/EventfulForElementorLiveFilter.php:1249
+msgid "Event Type"
+msgstr ""
+
+#: src/Frontend/Helpers/EventfulForElementorLiveFilter.php:1250
+msgid "Event Timeframe"
+msgstr ""
+
+#: src/Frontend/Helpers/EventfulForElementorLiveFilter.php:1251
+msgid "Event Month"
+msgstr ""
+
+#: src/Frontend/Helpers/EventfulForElementorLiveFilter.php:1252
+msgid "Event Year"
+msgstr ""
+
+#: src/Frontend/Helpers/EventfulForElementorLiveFilter.php:1254
+msgid "Filter events"
+msgstr ""
+
+#: src/Frontend/Helpers/EventfulForElementorLoopHtml.php:563, src/Frontend/Helpers/EventfulForElementorLoopHtml.php:495
+msgid "Previous page"
+msgstr ""
+
+#: src/Frontend/Helpers/EventfulForElementorLoopHtml.php:560, src/Frontend/Helpers/EventfulForElementorLoopHtml.php:492
+msgid "Next page"
+msgstr ""
+
+#: src/Frontend/Helpers/EventfulForElementorLoopHtml.php:624
+msgid "No events found based on your criteria."
+msgstr ""
+
+#: src/Frontend/Helpers/EventfulForElementorLoopHtml.php:1031
+msgid "Eventful requires The Events Calendar to be installed and activated."
+msgstr ""
+
+#: src/Frontend/Helpers/EventfulForElementorPremade.php:218, src/Frontend/Helpers/EventfulForElementorPremade.php:431, src/Admin/Widgets/Options/EventfulForElementorContents.php:942, src/Admin/Widgets/Options/EventfulForElementorContents.php:976, src/Admin/Widgets/Options/EventfulForElementorStyleReadmore.php:15, src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:685
+msgid "Read More"
+msgstr ""
+
+#: src/Frontend/Helpers/EventfulForElementorPremade.php:413, src/Frontend/Helpers/EventfulForElementorPremade.php:733
+msgid " + Google Map"
+msgstr ""
+
+#: src/Frontend/Helpers/EventfulForElementorPremade.php:631
+msgctxt "list view stock sold out"
+msgid "Sold out"
+msgstr ""
+
+#. translators: %s: number of tickets left.
+#: src/Frontend/Helpers/EventfulForElementorPremade.php:663
+msgid "%s ticket left"
+msgid_plural "(%s tickets left)"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Frontend/Helpers/EventfulForElementorPremade.php:660
+msgid "%s spot left"
+msgid_plural "%s spots left"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Frontend/Helpers/EventfulForElementorPremade.php:677
+msgid "Buy Now"
+msgstr ""
+
+#: src/Frontend/Helpers/EventfulForElementorPremade.php:674
+msgid "RSVP Now"
+msgstr ""
+
+#. translators: %d: number of days until the event starts.
+#: src/Frontend/Helpers/EventfulForElementorPremade.php:778
+msgid "In %d day"
+msgid_plural "In %d days"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Frontend/Helpers/EventfulForElementorPremade.php:775
+msgid "Tomorrow"
+msgstr ""
+
+#: src/Frontend/Helpers/EventfulForElementorPremade.php:766
+msgid "Happening Now"
+msgstr ""
+
+#: src/Frontend/Helpers/EventfulForElementorPremade.php:763, src/Frontend/templates/theme/minimal-list/theme-five.php:79
+msgid "Ended"
+msgstr ""
+
+#: src/Frontend/Helpers/EventfulForElementorPremade.php:848
+msgid "All day"
+msgstr ""
+
+#: src/Frontend/Helpers/EventfulForElementorSettingsAPI.php:484
+msgid "Choose File"
+msgstr ""
+
+#: src/Frontend/Helpers/EventfulForElementorSettingsAPI.php:764
+msgid "Pro"
+msgstr ""
+
+#. translators: %s: widget name, e.g. "Grid".
+#: src/Frontend/Helpers/EventfulForElementorSettingsAPI.php:817
+msgid "Demo: %s"
+msgstr ""
+
+#: src/Frontend/Helpers/EventfulForElementorSettingsAPI.php:818
+msgid "Demo"
+msgstr ""
+
+#: src/Frontend/templates/filter-bar.php:48, src/Admin/Widgets/Options/EventfulForElementorLayout.php:797
+msgid "Reset"
+msgstr ""
+
+#: src/Frontend/templates/filter-bar.php:77, src/Admin/Widgets/Options/EventfulForElementorLayout.php:829
+msgid "Show Filter"
+msgstr ""
+
+#: src/Frontend/templates/filter-bar.php:85, src/Admin/Widgets/Options/EventfulForElementorLayout.php:844
+msgid "Hide Filter"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorCarousel.php:22
+msgid "Carousel Mode"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorCarousel.php:25
+msgid "Standard"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorCarousel.php:26
+msgid "Center (Pro)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorCarousel.php:27
+msgid "Ticker (Pro)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorCarousel.php:38, src/Admin/Widgets/Options/EventfulForElementorContents.php:109
+msgid "Columns margin"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorCarousel.php:63
+msgid "AutoPlay"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorCarousel.php:65, src/Admin/Widgets/Options/EventfulForElementorCarousel.php:132, src/Admin/Widgets/Options/EventfulForElementorCarousel.php:142, src/Admin/Widgets/Options/EventfulForElementorCarousel.php:156, src/Admin/Widgets/Options/EventfulForElementorCarousel.php:454, src/Admin/Widgets/Options/EventfulForElementorCarousel.php:566, src/Admin/Widgets/Options/EventfulForElementorCarousel.php:579, src/Admin/Widgets/Options/EventfulForElementorCarousel.php:593, src/Admin/Widgets/Options/EventfulForElementorCarousel.php:607, src/Admin/Widgets/Options/EventfulForElementorCarousel.php:621, src/Admin/Widgets/Options/EventfulForElementorLayout.php:121, src/Admin/Widgets/Options/EventfulForElementorLayout.php:195, src/Admin/Widgets/Options/EventfulForElementorLayout.php:219, src/Admin/Widgets/Options/EventfulForElementorLayout.php:320, src/Admin/Widgets/Options/EventfulForElementorLayout.php:415, src/Admin/Widgets/Options/EventfulForElementorLayout.php:487, src/Admin/Widgets/Options/EventfulForElementorLayout.php:501, src/Admin/Widgets/Options/EventfulForElementorLayout.php:643, src/Admin/Widgets/Options/EventfulForElementorLayout.php:722, src/Admin/Widgets/Options/EventfulForElementorLayout.php:784, src/Admin/Widgets/Options/EventfulForElementorStyleReadmore.php:289, src/Admin/Widgets/Options/EventfulForElementorTimeline.php:64
+msgid "Yes"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorCarousel.php:66, src/Admin/Widgets/Options/EventfulForElementorCarousel.php:133, src/Admin/Widgets/Options/EventfulForElementorCarousel.php:143, src/Admin/Widgets/Options/EventfulForElementorCarousel.php:157, src/Admin/Widgets/Options/EventfulForElementorCarousel.php:455, src/Admin/Widgets/Options/EventfulForElementorCarousel.php:567, src/Admin/Widgets/Options/EventfulForElementorCarousel.php:580, src/Admin/Widgets/Options/EventfulForElementorCarousel.php:594, src/Admin/Widgets/Options/EventfulForElementorCarousel.php:608, src/Admin/Widgets/Options/EventfulForElementorCarousel.php:622, src/Admin/Widgets/Options/EventfulForElementorLayout.php:122, src/Admin/Widgets/Options/EventfulForElementorLayout.php:196, src/Admin/Widgets/Options/EventfulForElementorLayout.php:220, src/Admin/Widgets/Options/EventfulForElementorLayout.php:321, src/Admin/Widgets/Options/EventfulForElementorLayout.php:416, src/Admin/Widgets/Options/EventfulForElementorLayout.php:488, src/Admin/Widgets/Options/EventfulForElementorLayout.php:502, src/Admin/Widgets/Options/EventfulForElementorLayout.php:644, src/Admin/Widgets/Options/EventfulForElementorLayout.php:723, src/Admin/Widgets/Options/EventfulForElementorLayout.php:785, src/Admin/Widgets/Options/EventfulForElementorStyleReadmore.php:290, src/Admin/Widgets/Options/EventfulForElementorTimeline.php:65
+msgid "No"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorCarousel.php:77
+msgid "AutoPlay Speed"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorCarousel.php:89
+msgid "Carousel Speed"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorCarousel.php:101
+msgid "Ticker Speed"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorCarousel.php:115
+msgid "Column width"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorCarousel.php:130
+msgid "Pause on Hover"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorCarousel.php:140
+msgid "Infinite Loop"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorCarousel.php:154, src/Admin/Widgets/Options/EventfulForElementorContents.php:271
+msgid "Lazy Load"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorCarousel.php:168
+msgid "Carousel Direction"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorCarousel.php:171
+msgid "Right To Left"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorCarousel.php:172
+msgid "Left To Right"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorCarousel.php:181
+msgid "Transition Effect"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorCarousel.php:184
+msgid "Slide"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorCarousel.php:185
+msgid "Fade (Pro)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorCarousel.php:186
+msgid "Coverflow (Pro)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorCarousel.php:187
+msgid "Cube (Pro)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorCarousel.php:188
+msgid "Flip (Pro)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorCarousel.php:203
+msgid "Column"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorCarousel.php:204, src/Admin/Widgets/Options/EventfulForElementorCarousel.php:291, src/Admin/Widgets/Options/EventfulForElementorCarousel.php:468, src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:147
+msgid "Default"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorCarousel.php:205, src/Admin/Widgets/Options/EventfulForElementorCarousel.php:292, src/Admin/Widgets/Options/EventfulForElementorCarousel.php:469, src/Admin/Widgets/Options/EventfulForElementorContents.php:731, src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:133
+msgid "Custom"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorCarousel.php:217, src/Admin/Widgets/Options/EventfulForElementorCarousel.php:304, src/Admin/Widgets/Options/EventfulForElementorCarousel.php:481
+msgid "Large desktop"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorCarousel.php:231, src/Admin/Widgets/Options/EventfulForElementorCarousel.php:318, src/Admin/Widgets/Options/EventfulForElementorCarousel.php:495
+msgid "Desktop"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorCarousel.php:245, src/Admin/Widgets/Options/EventfulForElementorCarousel.php:332, src/Admin/Widgets/Options/EventfulForElementorCarousel.php:509
+msgid "Tablet"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorCarousel.php:259, src/Admin/Widgets/Options/EventfulForElementorCarousel.php:346, src/Admin/Widgets/Options/EventfulForElementorCarousel.php:523
+msgid "Mobile Landscape"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorCarousel.php:273, src/Admin/Widgets/Options/EventfulForElementorCarousel.php:360, src/Admin/Widgets/Options/EventfulForElementorCarousel.php:537
+msgid "Mobile"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorCarousel.php:290
+msgid "Row"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorCarousel.php:375, src/Admin/Widgets/Options/EventfulForElementorStyleCarousel.php:21
+msgid "Navigation"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorCarousel.php:387
+msgid "Navigation visibility"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorCarousel.php:390, src/Admin/Widgets/Options/EventfulForElementorCarousel.php:419, src/Admin/Widgets/Options/EventfulForElementorContents.php:38, src/Admin/Widgets/Options/EventfulForElementorContents.php:162, src/Admin/Widgets/Options/EventfulForElementorContents.php:173, src/Admin/Widgets/Options/EventfulForElementorContents.php:205, src/Admin/Widgets/Options/EventfulForElementorContents.php:273, src/Admin/Widgets/Options/EventfulForElementorContents.php:311, src/Admin/Widgets/Options/EventfulForElementorContents.php:337, src/Admin/Widgets/Options/EventfulForElementorContents.php:372, src/Admin/Widgets/Options/EventfulForElementorContents.php:424, src/Admin/Widgets/Options/EventfulForElementorContents.php:529, src/Admin/Widgets/Options/EventfulForElementorContents.php:800, src/Admin/Widgets/Options/EventfulForElementorContents.php:944, src/Admin/Widgets/Options/EventfulForElementorContents.php:1022, src/Admin/Widgets/Options/EventfulForElementorDetailssettings.php:53, src/Admin/Widgets/Options/EventfulForElementorLayout.php:134, src/Admin/Widgets/Options/EventfulForElementorLayout.php:144, src/Admin/Widgets/Options/EventfulForElementorLayout.php:812, src/Admin/Widgets/Options/EventfulForElementorPagination.php:22, src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:482, src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:500, src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:548, src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:617, src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:634, src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:668
+msgid "Show"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorCarousel.php:391, src/Admin/Widgets/Options/EventfulForElementorCarousel.php:420, src/Admin/Widgets/Options/EventfulForElementorContents.php:39, src/Admin/Widgets/Options/EventfulForElementorContents.php:163, src/Admin/Widgets/Options/EventfulForElementorContents.php:174, src/Admin/Widgets/Options/EventfulForElementorContents.php:206, src/Admin/Widgets/Options/EventfulForElementorContents.php:274, src/Admin/Widgets/Options/EventfulForElementorContents.php:312, src/Admin/Widgets/Options/EventfulForElementorContents.php:338, src/Admin/Widgets/Options/EventfulForElementorContents.php:373, src/Admin/Widgets/Options/EventfulForElementorContents.php:425, src/Admin/Widgets/Options/EventfulForElementorContents.php:530, src/Admin/Widgets/Options/EventfulForElementorContents.php:801, src/Admin/Widgets/Options/EventfulForElementorContents.php:945, src/Admin/Widgets/Options/EventfulForElementorContents.php:1023, src/Admin/Widgets/Options/EventfulForElementorDetailssettings.php:54, src/Admin/Widgets/Options/EventfulForElementorLayout.php:135, src/Admin/Widgets/Options/EventfulForElementorLayout.php:145, src/Admin/Widgets/Options/EventfulForElementorLayout.php:813, src/Admin/Widgets/Options/EventfulForElementorPagination.php:23, src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:483, src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:501, src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:549, src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:618, src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:635, src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:669
+msgid "Hide"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorCarousel.php:392, src/Admin/Widgets/Options/EventfulForElementorCarousel.php:421
+msgid "Hide on Mobile"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorCarousel.php:404, src/Admin/Widgets/Options/EventfulForElementorPagination.php:14, src/Admin/Widgets/Options/EventfulForElementorPagination.php:20, src/Admin/Widgets/Options/EventfulForElementorStyleCarousel.php:227, src/Admin/Widgets/Options/EventfulForElementorStylePagination.php:14
+msgid "Pagination"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorCarousel.php:416
+msgid "Pagination visibility"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorCarousel.php:433, src/Admin/Widgets/Options/EventfulForElementorPagination.php:32
+msgid "Pagination Type"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorCarousel.php:436
+msgid "Dots"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorCarousel.php:437
+msgid "Number (Pro)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorCarousel.php:452
+msgid "Dynamic pagination"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorCarousel.php:467
+msgid "Slides to scroll"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorCarousel.php:552
+msgid "Additional Options"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorCarousel.php:564
+msgid "Adaptive Carousel Height"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorCarousel.php:577
+msgid "Tab and Key Navigation"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorCarousel.php:591
+msgid "Touch Swipe"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorCarousel.php:605
+msgid "Mouse Draggable"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorCarousel.php:619
+msgid "Mouse Wheel"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:27
+msgid "Display Options"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:35, src/Admin/Widgets/Options/EventfulForElementorStyleSectionTitle.php:18
+msgid "Section Title"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:36
+msgid "Show a heading above the events."
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:47
+msgid "Section Title Text"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:49, src/Admin/Widgets/Options/EventfulForElementorLayout.php:105
+msgid "Upcoming Events"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:61
+msgid "Section Title HTML Tag"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:84
+msgid "Columns"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:134
+msgid "Rows margin"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:160
+msgid "Same Height"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:171, src/Admin/Widgets/Options/EventfulForElementorContents.php:220, src/Admin/Widgets/Options/EventfulForElementorStyleImage.php:12
+msgid "Image"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:203
+msgid "Load 2x Resolution Image in Retina Display"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:216
+msgid "Replace With"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:221
+msgid "Video (Pro)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:222
+msgid "Audio (Pro)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:234
+msgid "Zoom Effect"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:237
+msgid "None"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:238
+msgid "Zoom In (Pro)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:239
+msgid "Zoom Out (Pro)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:252
+msgid "Image Mode"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:255, src/Admin/Widgets/Options/EventfulForElementorStyleBox.php:109, src/Admin/Widgets/Options/EventfulForElementorStyleCarousel.php:32, src/Admin/Widgets/Options/EventfulForElementorStyleCategory.php:39, src/Admin/Widgets/Options/EventfulForElementorStyleFilterBar.php:25, src/Admin/Widgets/Options/EventfulForElementorStyleFilterBar.php:165, src/Admin/Widgets/Options/EventfulForElementorStylePagination.php:28, src/Admin/Widgets/Options/EventfulForElementorStyleReadmore.php:52, src/Admin/Widgets/Options/EventfulForElementorStyleTitle.php:42
+msgid "Normal"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:256
+msgid "Grayscale and Normal on Hover (Pro)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:257
+msgid "Grayscale on Hover (Pro)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:258
+msgid "Always Grayscale (Pro)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:288
+msgid "Taxonomy Position"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:291
+msgid "Top right"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:292
+msgid "Top center"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:293
+msgid "Top left"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:294
+msgid "Bottom left"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:295
+msgid "Bottom center"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:296
+msgid "Bottom right"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:309
+msgid "Preloader"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:325, src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:468
+msgid "Content Fields"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:335, src/Admin/Widgets/Options/EventfulForElementorLayout.php:157, src/Admin/Widgets/Options/EventfulForElementorStyleTitle.php:16, src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:72
+msgid "Title"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:347
+msgid "Title HTML Tag"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:370
+msgid "Limit Character"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:382
+msgid "Length"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:393, src/Admin/Widgets/Options/EventfulForElementorContents.php:769, src/Admin/Widgets/Options/EventfulForElementorContents.php:913, src/Admin/Widgets/Options/EventfulForElementorContents.php:1076, src/Admin/Widgets/Options/EventfulForElementorLayout.php:278, src/Admin/Widgets/Options/EventfulForElementorLayout.php:514, src/Admin/Widgets/Options/EventfulForElementorPagination.php:75, src/Admin/Widgets/Options/EventfulForElementorStyleSectionTitle.php:54, src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:246, src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:394
+msgid "Alignment"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:397, src/Admin/Widgets/Options/EventfulForElementorContents.php:773, src/Admin/Widgets/Options/EventfulForElementorContents.php:917, src/Admin/Widgets/Options/EventfulForElementorContents.php:994, src/Admin/Widgets/Options/EventfulForElementorContents.php:1080, src/Admin/Widgets/Options/EventfulForElementorLayout.php:282, src/Admin/Widgets/Options/EventfulForElementorLayout.php:518, src/Admin/Widgets/Options/EventfulForElementorPagination.php:79, src/Admin/Widgets/Options/EventfulForElementorStyleSectionTitle.php:58, src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:250, src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:398
+msgid "Left"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:401, src/Admin/Widgets/Options/EventfulForElementorContents.php:777, src/Admin/Widgets/Options/EventfulForElementorContents.php:921, src/Admin/Widgets/Options/EventfulForElementorContents.php:998, src/Admin/Widgets/Options/EventfulForElementorContents.php:1084, src/Admin/Widgets/Options/EventfulForElementorLayout.php:286, src/Admin/Widgets/Options/EventfulForElementorLayout.php:522, src/Admin/Widgets/Options/EventfulForElementorPagination.php:83, src/Admin/Widgets/Options/EventfulForElementorStyleSectionTitle.php:62, src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:254, src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:402
+msgid "Center"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:405, src/Admin/Widgets/Options/EventfulForElementorContents.php:781, src/Admin/Widgets/Options/EventfulForElementorContents.php:925, src/Admin/Widgets/Options/EventfulForElementorContents.php:1002, src/Admin/Widgets/Options/EventfulForElementorContents.php:1088, src/Admin/Widgets/Options/EventfulForElementorLayout.php:290, src/Admin/Widgets/Options/EventfulForElementorLayout.php:526, src/Admin/Widgets/Options/EventfulForElementorPagination.php:87, src/Admin/Widgets/Options/EventfulForElementorStyleSectionTitle.php:66, src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:258, src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:406
+msgid "Right"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:422
+msgid "Event Meta Fields"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:434
+msgid "Event Meta Data"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:439, src/Admin/Widgets/Options/EventfulForElementorContents.php:455
+msgid "Taxonomy"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:442, src/Admin/Widgets/Options/EventfulForElementorContents.php:637
+msgid "Price"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:443, src/Admin/Widgets/Options/EventfulForElementorContents.php:668
+msgid "Event Time"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:468, src/Admin/Widgets/Options/EventfulForElementorContents.php:470
+msgid "Select Taxonomy"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:477
+msgid "Taxonomy Icon"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:509
+msgid "Venue Settings"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:514
+msgid "Address"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:515
+msgid "City"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:516
+msgid "Country"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:517
+msgid "State"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:518
+msgid "Postal Code"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:519
+msgid "Phone"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:527
+msgid "Show Map Link"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:537, src/Admin/Widgets/Options/EventfulForElementorContents.php:570
+msgid "Meta Icon"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:614, src/Admin/Widgets/Options/EventfulForElementorContents.php:650
+msgid "Date Icon"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:681
+msgid "Event Icon"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:701
+msgid "Date Type"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:704
+msgid "Start Date and Time"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:705
+msgid "End Date and Time"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:706
+msgid "Start Date Time With End Date Time"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:715
+msgid "Date Format"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:718
+msgid "Default (01 January 2024 12:00 AM)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:719
+msgid "Default (January 01 2024 12:00 AM)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:720
+msgid "Default (January 01 12:00 AM)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:721
+msgid "Default ( 01 January 12:00 AM)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:722
+msgid "Default ( 01 Jan 12:00 AM)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:723
+msgid "Default ( Jan 01 12:00 AM)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:724, src/Admin/Widgets/Options/EventfulForElementorContents.php:726
+msgid "Default (01 January 2024)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:725
+msgid "Default (January 01 2024)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:727
+msgid "Default (Jan 01 2024)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:728
+msgid "Default (01 Jan 2024)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:729
+msgid "Default (12:50 AM)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:730
+msgid "Default (23:00)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:734, src/Admin/Widgets/Options/EventfulForElementorContents.php:747
+msgid "To define format, check <a href=\"https://wordpress.org/support/article/formatting-date-and-time/\" target=\"_blank\" rel=\"noopener noreferrer nofollow\"><em>this doc</em></a>."
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:741
+msgid "Custom Date Format"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:743
+msgid "j F, Y g:i A"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:757
+msgid "Separator Between"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:798, src/Admin/Widgets/Options/EventfulForElementorStyleContent.php:16, src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:74
+msgid "Content"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:810, src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:563
+msgid "Content Display Type"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:813, src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:566
+msgid "Excerpt"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:814, src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:567
+msgid "Content with Limit"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:815, src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:568
+msgid "Full Content"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:826
+msgid "Content Length Type"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:829, src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:517, src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:584
+msgid "Words"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:830, src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:518, src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:585
+msgid "Characters"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:842
+msgid "Words Length"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:857
+msgid "Characters Length"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:872
+msgid "HTML Tags"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:876
+msgid "Allow All"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:877
+msgid "Strip All"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:878
+msgid "Allow Some"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:890
+msgid "HTML Tags Names"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:901
+msgid "Ending Excerpt"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:957
+msgid "Read More Type"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:960, src/Admin/Widgets/Options/EventfulForElementorLayout.php:430
+msgid "Button"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:961, src/Admin/Widgets/Options/EventfulForElementorStyleReadmore.php:225
+msgid "Text Link"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:974
+msgid "Read More Text"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:990
+msgid "Read More Alignment"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:1020, src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:75
+msgid "Social Share"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:1032
+msgid "Sharing Media"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:1037
+msgid "Facebook"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:1038
+msgid "Twitter"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:1039
+msgid "LinkedIn"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:1040
+msgid "Email"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:1041
+msgid "WhatsApp"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:1042
+msgid "Pinterest (Pro)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:1043
+msgid "Instagram (Pro)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:1044
+msgid "VK (Pro)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:1045
+msgid "digg (Pro)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:1046
+msgid "Tumblr (Pro)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:1047
+msgid "Reddit (Pro)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:1048
+msgid "Pocket (Pro)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:1049
+msgid "Xing (Pro)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:1059
+msgid "Icon Shape"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:1062
+msgid "Circle"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:1063
+msgid "Rounded"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:1064
+msgid "Square"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorContents.php:1065
+msgid "Icon only"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorDetailssettings.php:14
+msgid "Detail Settings"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorDetailssettings.php:21
+msgid "Detail Page Link Type"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorDetailssettings.php:24
+msgid "Single Page"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorDetailssettings.php:25
+msgid "None (no link action)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorDetailssettings.php:33
+msgid "Target"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorDetailssettings.php:36
+msgid "Current Tab"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorDetailssettings.php:37
+msgid "New Tab"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorDetailssettings.php:38
+msgid "Parent"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorDetailssettings.php:39
+msgid "Top"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorDetailssettings.php:51
+msgid "Add rel=\"nofollow\" to item links"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:15, src/Admin/Widgets/Options/EventfulForElementorLayout.php:31
+msgid "Filter Events"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:22, src/Admin/Widgets/Options/EventfulForElementorStyleBox.php:22
+msgid "Widget Name"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:32
+msgid "Show the latest events, or only events marked as featured in The Events Calendar."
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:35
+msgid "Latest"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:36, src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:381
+msgid "Featured"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:45
+msgid "Include Or Exclude"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:49, src/Admin/Widgets/Options/EventfulForElementorLayout.php:59
+msgid "Include Only"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:50, src/Admin/Widgets/Options/EventfulForElementorLayout.php:73
+msgid "Exclude"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:87
+msgid "Exclude by event type"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:93
+msgid "Current Event"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:94
+msgid "Password Protected Events"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:102
+msgid "Type of Event"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:106
+msgid "Past Events (Pro)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:107
+msgid "All (Upcoming + Past) (Pro)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:118
+msgid "Determine Status by Start Date"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:119
+msgid "Events are upcoming until they begin, and past once they start. When off, an event stays upcoming until it ends."
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:153
+msgid "Order By"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:156, src/Admin/Widgets/Options/EventfulForElementorLayout.php:687
+msgid "ID"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:158
+msgid "Event Start Date"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:159
+msgid "Event Slug"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:160
+msgid "Random"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:169
+msgid "Order"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:172
+msgid "Ascending"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:173
+msgid "Descending"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:182
+msgid "Limit"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:183, src/Admin/Widgets/Options/EventfulForElementorPagination.php:106
+msgid "Number of total items to display."
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:193
+msgid "Keyword Search"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:205
+msgid "Type Keyword"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:207
+msgid "Enter keyword(s)."
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:217
+msgid "Show Search in Live Filters"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:231, src/Admin/Widgets/Options/EventfulForElementorLayout.php:462
+msgid "Label"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:233
+msgid "Type live filter label."
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:244
+msgid "Placeholder"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:257
+msgid "Max Width"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:308
+msgid "Advanced Filtering"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:318
+msgid "Enable Advanced Filtering"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:331
+msgid "Categories"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:332
+msgid "Tags"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:338
+msgid "Select Option"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:339
+msgid "Select which event data you want to filter by."
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:351
+msgid "Choose Category(s)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:352
+msgid "Leave empty to display events from all available categories."
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:368
+msgid "Choose Tag(s)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:369
+msgid "Leave empty to include events from all tags."
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:389
+msgid "Operator"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:390
+msgid "IN: associated with one or more terms. AND: matches all terms. NOT IN: excludes the terms."
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:393
+msgid "IN"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:394, src/Admin/Widgets/Options/EventfulForElementorLayout.php:578
+msgid "AND"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:395
+msgid "NOT IN"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:412
+msgid "Show Ajax Live Filter"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:413
+msgid "Enable to show this filter in the Ajax Live Filter bar."
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:427
+msgid "Filter Type"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:431
+msgid "Dropdown (Pro)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:432
+msgid "Radio (Pro)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:433
+msgid "Checkbox (Pro)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:447
+msgid "Filter Icon"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:448
+msgid "Shown in the \"All\" button, or beside the dropdown."
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:473
+msgid "Rename \"All\" Text"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:485
+msgid "Hide Empty Option(s)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:499
+msgid "Show Event Count"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:541
+msgid "Filter Options"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:553
+msgid "All Category"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:561
+msgid "All Tags"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:575
+msgid "Filter Relation"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:579
+msgid "OR"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:592
+msgid "Filter Option Column(s)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:618
+msgid "Margin Between Columns"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:640
+msgid "Filter by URL Parameter"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:641
+msgid "Narrow the events by a term taken from the page URL, e.g. ?state=hawaii shows only events tagged \"hawaii\". It is combined (AND) with the other filters of this widget."
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:654
+msgid "Parameter Name"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:655
+msgid "Letters, numbers, - and _ only. Avoid names WordPress uses itself, such as tag, cat, category, s, p or page."
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:668
+msgid "Filter By"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:669
+msgid "Any taxonomy registered on events, including custom ones."
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:682
+msgid "Match Value By"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:683
+msgid "Separate several values with commas to show events in any of them, e.g. ?state=hawaii,alaska."
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:686
+msgid "Slug"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:699
+msgid "Missing or Unknown Value"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:700
+msgid "What to show when the URL has no value for the parameter, or a value that matches no term."
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:703
+msgid "Events Without This Filter"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:704
+msgid "No Events"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:719
+msgid "Match Current Page's Terms"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:720
+msgid "Show only the events that share the terms of the page the widget is on, for the taxonomies chosen below. Made for Single templates: one widget serves every post. The taxonomies must be assigned to both that post type and events. Combined (AND) with the other filters of this widget."
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:733
+msgid "Taxonomies to Match"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:748
+msgid "Match"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:749
+msgid "All: an event must share a term in every taxonomy (state AND category). Any: one shared taxonomy is enough. Within one taxonomy, an event matching any of the page's terms counts."
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:752
+msgid "All Taxonomies"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:753
+msgid "Any Taxonomy"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:765
+msgid "Page Without Terms"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:766
+msgid "What to do when the page has no term in one of the taxonomies."
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:769
+msgid "Skip That Taxonomy"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:770
+msgid "Show No Events"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:782
+msgid "Show Reset Button"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:795
+msgid "Reset Button Text"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:809, src/Admin/Widgets/Options/EventfulForElementorStyleFilterBar.php:144
+msgid "Show/Hide Filter Button"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:810
+msgid "Collapse the advanced filters behind a button placed next to the search bar."
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:827
+msgid "Show Button Text"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorLayout.php:842
+msgid "Hide Button Text"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorPagination.php:36
+msgid "Load More Button (Ajax)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorPagination.php:37
+msgid "Ajax Number Pagination (Pro)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorPagination.php:38
+msgid "Infinite Scroll (Ajax) (Pro)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorPagination.php:39
+msgid "No Ajax (Normal Pagination) (Pro)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorPagination.php:51
+msgid "Load More Button Label"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorPagination.php:53
+msgid "Load More"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorPagination.php:63
+msgid "Ending Message"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorPagination.php:65
+msgid "No more events available"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorPagination.php:105
+msgid "Events Per Page"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorStyleBox.php:14
+msgid "Box"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorStyleBox.php:32, src/Admin/Widgets/Options/EventfulForElementorStyleCarousel.php:138, src/Admin/Widgets/Options/EventfulForElementorStyleCategory.php:146, src/Admin/Widgets/Options/EventfulForElementorStylePagination.php:180, src/Admin/Widgets/Options/EventfulForElementorStyleReadmore.php:153
+msgid "Border Width"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorStyleBox.php:45, src/Admin/Widgets/Options/EventfulForElementorStyleCarousel.php:152, src/Admin/Widgets/Options/EventfulForElementorStyleCategory.php:159, src/Admin/Widgets/Options/EventfulForElementorStyleImage.php:64, src/Admin/Widgets/Options/EventfulForElementorStylePagination.php:193, src/Admin/Widgets/Options/EventfulForElementorStyleReadmore.php:166
+msgid "Border Radius"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorStyleBox.php:67, src/Admin/Widgets/Options/EventfulForElementorStyleCategory.php:181, src/Admin/Widgets/Options/EventfulForElementorStyleReadmore.php:187, src/Admin/Widgets/Options/EventfulForElementorStyleReadmore.php:264
+msgid "Padding"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorStyleBox.php:86, src/Admin/Widgets/Options/EventfulForElementorStyleCarousel.php:174, src/Admin/Widgets/Options/EventfulForElementorStyleCategory.php:194, src/Admin/Widgets/Options/EventfulForElementorStyleContent.php:68, src/Admin/Widgets/Options/EventfulForElementorStyleEventMeta.php:65, src/Admin/Widgets/Options/EventfulForElementorStyleImage.php:76, src/Admin/Widgets/Options/EventfulForElementorStylePagination.php:214, src/Admin/Widgets/Options/EventfulForElementorStyleReadmore.php:200, src/Admin/Widgets/Options/EventfulForElementorStyleReadmore.php:275, src/Admin/Widgets/Options/EventfulForElementorStyleSectionTitle.php:79, src/Admin/Widgets/Options/EventfulForElementorStyleTitle.php:93
+msgid "Margin"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorStyleBox.php:118, src/Admin/Widgets/Options/EventfulForElementorStyleBox.php:179, src/Admin/Widgets/Options/EventfulForElementorStyleCategory.php:64, src/Admin/Widgets/Options/EventfulForElementorStyleCategory.php:116, src/Admin/Widgets/Options/EventfulForElementorStylePagination.php:50, src/Admin/Widgets/Options/EventfulForElementorStylePagination.php:101, src/Admin/Widgets/Options/EventfulForElementorStylePagination.php:150, src/Admin/Widgets/Options/EventfulForElementorStyleReadmore.php:74, src/Admin/Widgets/Options/EventfulForElementorStyleReadmore.php:123
+msgid "Background Color"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorStyleBox.php:132, src/Admin/Widgets/Options/EventfulForElementorStyleBox.php:193, src/Admin/Widgets/Options/EventfulForElementorStyleCarousel.php:69, src/Admin/Widgets/Options/EventfulForElementorStyleCategory.php:77, src/Admin/Widgets/Options/EventfulForElementorStyleCategory.php:129, src/Admin/Widgets/Options/EventfulForElementorStyleFilterBar.php:63, src/Admin/Widgets/Options/EventfulForElementorStylePagination.php:64, src/Admin/Widgets/Options/EventfulForElementorStylePagination.php:114, src/Admin/Widgets/Options/EventfulForElementorStylePagination.php:163, src/Admin/Widgets/Options/EventfulForElementorStyleReadmore.php:87, src/Admin/Widgets/Options/EventfulForElementorStyleReadmore.php:136
+msgid "Border Color"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorStyleBox.php:170, src/Admin/Widgets/Options/EventfulForElementorStyleCarousel.php:85, src/Admin/Widgets/Options/EventfulForElementorStyleCategory.php:91, src/Admin/Widgets/Options/EventfulForElementorStyleFilterBar.php:193, src/Admin/Widgets/Options/EventfulForElementorStylePagination.php:129, src/Admin/Widgets/Options/EventfulForElementorStyleReadmore.php:101, src/Admin/Widgets/Options/EventfulForElementorStyleTitle.php:68
+msgid "Hover"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorStyleBox.php:234
+msgid "Overlay Background"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorStyleBox.php:249
+msgid "Background Opacity"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorStyleCarousel.php:41, src/Admin/Widgets/Options/EventfulForElementorStyleCarousel.php:94, src/Admin/Widgets/Options/EventfulForElementorStyleCarousel.php:238, src/Admin/Widgets/Options/EventfulForElementorStyleCategory.php:48, src/Admin/Widgets/Options/EventfulForElementorStyleCategory.php:100, src/Admin/Widgets/Options/EventfulForElementorStyleContent.php:53, src/Admin/Widgets/Options/EventfulForElementorStyleEventMeta.php:52, src/Admin/Widgets/Options/EventfulForElementorStyleFilterBar.php:34, src/Admin/Widgets/Options/EventfulForElementorStyleFilterBar.php:86, src/Admin/Widgets/Options/EventfulForElementorStyleFilterBar.php:172, src/Admin/Widgets/Options/EventfulForElementorStyleFilterBar.php:200, src/Admin/Widgets/Options/EventfulForElementorStylePagination.php:36, src/Admin/Widgets/Options/EventfulForElementorStylePagination.php:88, src/Admin/Widgets/Options/EventfulForElementorStylePagination.php:137, src/Admin/Widgets/Options/EventfulForElementorStyleReadmore.php:61, src/Admin/Widgets/Options/EventfulForElementorStyleReadmore.php:110, src/Admin/Widgets/Options/EventfulForElementorStyleReadmore.php:244, src/Admin/Widgets/Options/EventfulForElementorStyleSectionTitle.php:41, src/Admin/Widgets/Options/EventfulForElementorStyleTitle.php:51, src/Admin/Widgets/Options/EventfulForElementorStyleTitle.php:77
+msgid "Color"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorStyleCarousel.php:55, src/Admin/Widgets/Options/EventfulForElementorStyleCarousel.php:108, src/Admin/Widgets/Options/EventfulForElementorStyleFilterBar.php:50, src/Admin/Widgets/Options/EventfulForElementorStyleFilterBar.php:99, src/Admin/Widgets/Options/EventfulForElementorStyleFilterBar.php:182, src/Admin/Widgets/Options/EventfulForElementorStyleFilterBar.php:210
+msgid "Background"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorStyleCarousel.php:122, src/Admin/Widgets/Options/EventfulForElementorStyleFilterBar.php:112
+msgid "Border"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorStyleCarousel.php:196
+msgid "Arrow Icon Size"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorStyleCarousel.php:214
+msgid "Lazy Preloader Color"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorStyleCarousel.php:249
+msgid "Active Color"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorStyleCategory.php:13
+msgid "Category Badge"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorStyleEventMeta.php:16, src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:73
+msgid "Event Meta"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorStyleFilterBar.php:14
+msgid "Filter Bar"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorStyleFilterBar.php:77, src/Admin/Widgets/Options/EventfulForElementorStylePagination.php:80
+msgid "Active"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorStyleFilterBar.php:126
+msgid "Filter Wrapper Margin Bottom"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorStyleImage.php:27
+msgid "Image Height"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorStyleImage.php:28
+msgid "Fill card stretches the image to the full height of the card, so no empty space is left under it."
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorStyleImage.php:31
+msgid "Auto"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorStyleImage.php:32
+msgid "Fill card"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorStyleImage.php:43
+msgid "Object Fit"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorStyleImage.php:46
+msgid "Cover"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorStyleImage.php:47
+msgid "Contain"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorStyleReadmore.php:254
+msgid "Hover Color"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorStyleReadmore.php:287
+msgid "Keep on One Line"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:50
+msgid "Template preview"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:71
+msgid "Thumbnail"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:110
+msgid "Template One"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:111
+msgid "Template Two"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:112
+msgid "Template Three"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:113
+msgid "Template Four"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:116
+msgid "Template Five"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:122
+msgid "Template Styles"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:129
+msgid "Template Type"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:130
+msgid "Custom lets you fully control the layout. Pre-made Templates provide ready-to-use designs you can customize."
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:134
+msgid "Pre-made Templates"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:144
+msgid "Event Content Position"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:148
+msgid "Overlay (Pro)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:163
+msgid "Content Position"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:166
+msgid "Left Image"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:167
+msgid "Right Image (Pro)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:188
+msgid "Stack on Mobile"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:189
+msgid "Puts the image above the text, full width, when the list is no wider than the breakpoint: on phones, and in narrow columns on any screen."
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:202
+msgid "Breakpoint (px)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:203
+msgid "Width of the list at which it stacks. 767 matches phones for a full-width list."
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:220
+msgid "Image Aspect Ratio"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:221
+msgid "Shape of the image when stacked."
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:224
+msgid "Original"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:297
+msgid "Element"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:307
+msgid "Sortable Event Elements"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:308
+msgid "Drag to reorder the parts of each event. Remove a row to leave that element out."
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:323
+msgid "Template Style"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:324
+msgid "Select which template style you want to display."
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:357
+msgid "Theme Color Scheme"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:369
+msgid "Non Featured"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:382
+msgid "Used for events flagged as featured in The Events Calendar."
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:421
+msgid "Date Strip Background"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:435
+msgid "Date Strip Gradient"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:448
+msgid "Gradient Direction"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:451
+msgid "To Right"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:452
+msgid "To Left"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:453
+msgid "To Bottom"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:454
+msgid "To Top"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:480
+msgid "Event Category"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:498
+msgid "Event Title"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:514
+msgid "Title Length Unit"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:531
+msgid "Title Length"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:532
+msgid "Leave it empty to show the full event title."
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:546
+msgid "Event Content"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:581
+msgid "Content Length Unit"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:599
+msgid "Content Length"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:600
+msgid "Leave it empty to show the full event content."
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:615
+msgid "Event Venue"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:632
+msgid "Event Price"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:647
+msgid "Price Position"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:650
+msgid "Left Side"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:651
+msgid "Right Side"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:652
+msgid "Before Read More"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:653
+msgid "After Read More"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:666
+msgid "Read More Button"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTemplateStyle.php:683
+msgid "Read More Button Label"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTimeline.php:26
+msgid "Timeline Style"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTimeline.php:29
+msgid "Vertical"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTimeline.php:30
+msgid "Horizontal (Pro)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTimeline.php:40
+msgid "Vertical Timeline Style"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTimeline.php:41
+msgid "Choose a design style for the vertical timeline layout."
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTimeline.php:44
+msgid "Style 01 — Alternating"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTimeline.php:45
+msgid "Style 02 — Staggered Columns (Pro)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTimeline.php:46
+msgid "Style 03 — Two Columns (Pro)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTimeline.php:47
+msgid "Style 04 — Line on Left (Pro)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTimeline.php:48
+msgid "Style 05 — Line on Right (Pro)"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTimeline.php:61
+msgid "Month/Year Separator"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTimeline.php:62
+msgid "Show a month and year label on the timeline line between event groups."
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTimeline.php:76
+msgid "Space Between Events"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTimeline.php:95
+msgid "Timeline Colors"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTimeline.php:104
+msgid "Date Badge Color"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTimeline.php:105
+msgid "Background of the month and year badge shown above each event group."
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTimeline.php:121
+msgid "Timeline Line Thickness"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTimeline.php:122
+msgid "Width of the line that runs through the timeline."
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTimeline.php:141
+msgid "Fill on Scroll"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTimeline.php:142
+msgid "The line fills as the visitor scrolls past the events. Off: a solid line in Track Color."
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTimeline.php:144
+msgid "On"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTimeline.php:145
+msgid "Off"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTimeline.php:158
+msgid "Track Color"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTimeline.php:159
+msgid "The unfilled part of the line. Leave empty for the default light grey."
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTimeline.php:171
+msgid "Fill Color"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTimeline.php:172
+msgid "Color of the line as it fills."
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTimeline.php:187
+msgid "Event Dot Color"
+msgstr ""
+
+#: src/Admin/Widgets/Options/EventfulForElementorTimeline.php:188
+msgid "Color of the dot marker shown next to each event on the timeline line."
+msgstr ""
+
+#: src/Frontend/templates/theme/grid/theme-four.php:38, src/Frontend/templates/theme/minimal-list/theme-five.php:39
+msgid "Online"
+msgstr ""
+
+#: src/Frontend/templates/theme/grid/theme-four.php:49, src/Frontend/templates/theme/minimal-list/theme-four.php:49
+msgid "Event Ended"
+msgstr ""
+
+#: src/Frontend/templates/theme/grid/theme-four.php:54
+msgid "Get Tickets"
+msgstr ""
+
+#: src/Frontend/templates/theme/minimal-list/theme-five.php:53
+msgid "Days"
+msgstr ""
+
+#: src/Frontend/templates/theme/minimal-list/theme-five.php:54
+msgid "Hrs"
+msgstr ""
+
+#: src/Frontend/templates/theme/minimal-list/theme-five.php:55
+msgid "Min"
+msgstr ""
+
+#: src/Frontend/templates/theme/minimal-list/theme-five.php:56
+msgid "Sec"
+msgstr ""
+
+#. translators: %s: the event's date and time.
+#: src/Frontend/templates/theme/minimal-list/theme-five.php:71
+msgid "Starts %s"
+msgstr ""
+
+#: src/Frontend/templates/theme/minimal-list/theme-five.php:78
+msgid "Live now"
+msgstr ""
+
+#: src/Frontend/templates/theme/minimal-list/theme-five.php:92
+msgid "Remind me"
+msgstr ""
+
+#. translators: %s: event title.
+#: src/Frontend/templates/theme/minimal-list/theme-five.php:96
+msgid "View %s"
+msgstr ""
+
+#: src/Frontend/templates/theme/minimal-list/theme-four.php:35
+msgid "Virtual Event"
+msgstr ""
+
+#: src/Frontend/templates/theme/minimal-list/theme-four.php:35
+msgid "In-Person Event"
+msgstr ""
+
+#: src/Frontend/templates/theme/minimal-list/theme-four.php:70
+msgid "Register"
+msgstr ""

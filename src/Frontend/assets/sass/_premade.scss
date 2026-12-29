@@ -1,0 +1,872 @@
+// ─────────────────────────────────────────────────────────────────────────────────────────
+// Pre-made Templates
+//
+// Styles for the ready-made designs rendered by templates/theme/{grid,list}/theme-*.php.
+// Colours come from the per-widget Theme Color Scheme as CSS custom properties set on the
+// item itself (--featured / --non_featured / --content_alignment), so a single rule set
+// serves every widget on the page.
+// ─────────────────────────────────────────────────────────────────────────────────────────
+
+.ta-efpe-section {
+  .efpe-item {
+    &.theme-one,
+    &.theme-two,
+    &.theme-three,
+    &.theme-four {
+      background-color: #ffffff;
+      border-radius: 5px;
+      overflow: hidden;
+      box-shadow: 0 0 15px -6px rgba(0, 0, 0, 0.2);
+      // Natural height by default — the Same Height option opts in to stretching (below).
+      height: auto;
+
+      // `overflow: hidden` + the transition keep the shared Zoom Effect / Image Mode
+      // classes on the item working for the pre-made designs too.
+      .event__image {
+        position: relative;
+        overflow: hidden;
+
+        img {
+          display: block;
+          width: 100%;
+          height: auto;
+          object-fit: cover;
+          transition: 0.3s;
+        }
+      }
+
+      .event__wrapper {
+        padding: 15px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        text-align: var(--content_alignment, left);
+      }
+
+      .event__title {
+        h2,
+        a {
+          font-size: 20px;
+          line-height: 26px;
+          margin-top: 0;
+          margin-bottom: 0;
+          color: #222222;
+          word-break: break-word;
+
+          &:hover {
+            color: var(--non_featured);
+          }
+        }
+      }
+
+      .event__meta {
+        font-size: 14px;
+        line-height: 16px;
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 5px;
+        justify-content: var(--content_alignment, left);
+
+        .event_category {
+          border: 1px solid var(--non_featured);
+          color: var(--non_featured);
+          padding: 3px 6px;
+          border-radius: 3px;
+          line-height: 14px;
+          // At least 24px tall: the minimum touch target size.
+          display: inline-flex;
+          align-items: center;
+          min-height: 24px;
+        }
+
+        .event_date {
+          display: flex;
+          align-items: center;
+          gap: 3px;
+        }
+      }
+
+      // #5F6680 is 5.7:1 on white (WCAG AA), as the Event Meta default; was #939292 (3.1:1).
+      .event__content {
+        font-size: 15px;
+        line-height: 1.5em;
+        color: #5F6680;
+
+        a {
+          color: #5F6680;
+        }
+      }
+
+      // #5F6680 is 5.7:1 on white (WCAG AA), as the Event Meta default; was #939292 (3.1:1).
+      .event__venue {
+        font-size: 15px;
+        line-height: 1.5em;
+        color: #5F6680;
+
+        i {
+          padding-top: 3px;
+          margin-right: 5px;
+        }
+
+        a {
+          color: #5F6680;
+        }
+
+        .venue_content {
+          font-style: italic;
+        }
+      }
+
+      .event__buttons {
+        .event_price {
+          font-size: 15px;
+          font-weight: 700;
+
+          i {
+            margin-right: 3px;
+          }
+
+          a {
+            display: none;
+          }
+        }
+
+        &.event_price_after_read_more .event_price {
+          display: block;
+          margin-top: 10px;
+        }
+
+        &.event_price_before_read_more .event_price {
+          display: block;
+          margin-bottom: 10px;
+        }
+
+        &.event_price_right_side,
+        &.event_price_left_side {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          gap: 10px;
+          flex-wrap: wrap;
+        }
+      }
+
+      .event__btn {
+        border: 1px solid var(--non_featured);
+        background-color: transparent;
+        color: #222222;
+        transition: all 0.3s;
+        padding: 6px 14px;
+        font-size: 15px;
+        line-height: 1.5em;
+        border-radius: 3px;
+        display: inline-block;
+
+        &:hover {
+          background-color: var(--non_featured);
+          color: #ffffff;
+        }
+      }
+
+      &.content_center {
+        .event__buttons.event_price_right_side,
+        .event__buttons.event_price_left_side {
+          justify-content: center;
+        }
+      }
+
+      &.content_right {
+        .event__buttons.event_price_right_side,
+        .event__buttons.event_price_left_side {
+          justify-content: flex-end;
+        }
+      }
+    }
+
+    // ── Template Three: rounded date badge overlapping the bottom of the thumbnail ──────
+    &.theme-three {
+      .thumb_meta_wrapper {
+        display: flex;
+        align-items: flex-end;
+        gap: 12px;
+        padding: 0 18px;
+        justify-content: var(--content_alignment, left);
+
+        .event__meta {
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 2px;
+          padding-bottom: 8px;
+          font-size: 13px;
+          line-height: 16px;
+          color: #222222;
+
+          .event_date,
+          a {
+            color: #222222;
+            display: flex;
+            gap: 6px;
+            align-items: center;
+          }
+
+          i {
+            font-size: 12px;
+          }
+        }
+      }
+
+      .date_meta {
+        background-color: var(--non_featured);
+        color: #ffffff;
+        display: inline-block;
+        border-radius: 15px 15px 0px;
+        margin-top: -30px;
+        text-align: center;
+        padding: 10px 18px;
+        width: 85px;
+        height: 85px;
+        line-height: 1;
+        .day {
+          font-size: 36px;
+          font-weight: 700;
+          line-height: 42px;
+        }
+        .month {
+          font-size: 16px;
+          line-height: 18px;
+          font-weight: 500;
+        }
+      }
+    }
+
+    // ── Featured events swap the accent colour ──────────────────────────────────────────
+    &.eventful_featured {
+      &.theme-three .date_meta {
+        background-color: var(--featured);
+      }
+
+      .eventful__item__thumb_meta {
+        .meta_wrapper {
+          background-color: var(--featured);
+        }
+
+        &.social_media li a:hover {
+          background-color: var(--featured);
+        }
+      }
+
+      &.theme-one,
+      &.theme-two,
+      &.theme-three,
+      &.theme-four {
+        .event__meta .event_category {
+          border-color: var(--featured);
+          color: var(--featured);
+        }
+
+        .event__title {
+          h2,
+          a {
+            &:hover {
+              color: var(--featured);
+            }
+          }
+        }
+
+        .event__btn {
+          border-color: var(--featured);
+          color: var(--featured);
+
+          &:hover {
+            background-color: var(--featured);
+            color: #ffffff;
+          }
+        }
+      }
+    }
+
+    // ── Thumbnail badges ────────────────────────────────────────────────────────────────
+    .eventful__item__thumb_meta {
+      position: absolute;
+      top: 15px;
+      left: 12px;
+      z-index: 2;
+      line-height: normal;
+
+      .meta_wrapper {
+        list-style: none;
+        color: #ffffff;
+        text-decoration: none;
+        background-color: var(--non_featured);
+        padding: 10px 15px;
+        border-radius: 5px;
+        font-size: 15px;
+        font-weight: 500;
+        margin-bottom: 0;
+        line-height: 18px;
+        display: inline-block;
+        text-align: center;
+
+        .day {
+          font-size: 26px;
+          line-height: 23px;
+          font-weight: 700;
+
+          @media only screen and (max-width: 600px) {
+            font-size: 22px;
+            line-height: 20px;
+          }
+        }
+
+        i {
+          margin-right: 3px;
+          font-weight: 700;
+        }
+      }
+
+      a {
+        color: #ffffff;
+      }
+
+      &.top_right {
+        top: 15px;
+        right: 12px;
+        left: auto;
+      }
+
+      &.bottom_left {
+        top: auto;
+        bottom: 15px;
+        left: 12px;
+      }
+
+      &.bottom_right {
+        top: auto;
+        bottom: 15px;
+        right: 12px;
+        left: auto;
+      }
+
+      // Template Two: full-width gradient date strip across the bottom of the thumbnail.
+      &.thumb_bottom {
+        width: 100%;
+        left: 0;
+        bottom: 0;
+        top: auto;
+
+        .meta_wrapper {
+          border-radius: 0;
+          background-image: linear-gradient(
+            var(--gradient_direction),
+            var(--gradient_bg_start),
+            var(--gradient_bg_end)
+          );
+          background-color: transparent;
+          text-align: var(--content_alignment, left);
+          padding: 8px 12px;
+          display: block;
+        }
+      }
+
+      &.social_media {
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 3px;
+
+        .meta_wrapper {
+          padding: 5px;
+        }
+
+        ul.social_media {
+          position: absolute;
+          top: 0;
+          right: 33px;
+          opacity: 0;
+          visibility: hidden;
+          margin: 0;
+          padding: 6px;
+          display: flex;
+          flex-direction: column;
+          gap: 5px;
+          background-color: #ffffff;
+          box-shadow: 0 0 6px -2px rgb(187, 187, 187);
+          border-radius: 3px;
+          transition: all 0.5s ease;
+        }
+
+        &.top_left ul.social_media,
+        &.bottom_left ul.social_media {
+          right: auto;
+          left: 33px;
+        }
+
+        &.bottom_left ul.social_media,
+        &.bottom_right ul.social_media {
+          top: auto;
+          bottom: 0;
+        }
+
+        &.top_right .social_media_wrapper,
+        &.bottom_right .social_media_wrapper {
+          padding-left: 5px;
+        }
+
+        &.top_left .social_media_wrapper,
+        &.bottom_left .social_media_wrapper {
+          padding-right: 5px;
+        }
+
+        .social_media_wrapper {
+          transition: all 0.3s;
+
+          &:hover ul.social_media {
+            opacity: 1;
+            visibility: visible;
+          }
+        }
+
+        li {
+          list-style: none;
+
+          a {
+            width: 24px;
+            height: 24px;
+            border-radius: 3px;
+            color: #ffffff;
+            background-color: #222222;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 16px;
+
+            &:hover {
+              background-color: var(--non_featured);
+            }
+
+            i {
+              margin-right: 0;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  // ── Same Height ───────────────────────────────────────────────────────────────────────
+  // Opt-in only: without the option every card keeps its natural, content-driven height.
+  &.eventful_for_elementor_same_height {
+    .efpe-item {
+      &.theme-one,
+      &.theme-two,
+      &.theme-three,
+      &.theme-four {
+        height: 100%;
+      }
+    }
+  }
+}
+
+// Image Height "Fill card" for the pre-made List and Minimal List designs (see _item.scss).
+.elementor-widget.efpe-list-img-fill .ta-efpe-section .efpe-item {
+  &.theme-one,
+  &.theme-two,
+  &.theme-three,
+  &.theme-four {
+    &.left_thumb,
+    &.right_thumb {
+      .event__image {
+        align-self: stretch;
+        display: flex;
+
+        a {
+          display: block;
+          width: 100%;
+          height: 100%;
+        }
+
+        img {
+          width: 100%;
+          height: 100%;
+              object-fit: var(--efpe-list-img-fit, cover);
+        }
+      }
+    }
+  }
+}
+
+// Stack on Mobile for the pre-made List and Minimal List designs (see _item.scss).
+.elementor-widget.efpe-list-stacked .ta-efpe-section .efpe-item {
+  &.theme-one,
+  &.theme-two,
+  &.theme-three,
+  &.theme-four {
+    &.left_thumb,
+    &.right_thumb {
+      flex-direction: column;
+
+      .event__image {
+        display: block;
+        flex: 0 0 auto;
+        align-self: stretch;
+        width: 100%;
+        min-width: 0;
+        max-width: 100%;
+
+        a {
+          display: block;
+          height: auto;
+        }
+
+        img {
+          width: 100%;
+          height: auto;
+        }
+      }
+    }
+  }
+}
+
+.elementor-widget.efpe-list-stacked.efpe-list-stack-ratio-16-9 .ta-efpe-section .efpe-item .event__image img {
+  aspect-ratio: 16 / 9 !important;
+  object-fit: cover;
+}
+
+.elementor-widget.efpe-list-stacked.efpe-list-stack-ratio-3-2 .ta-efpe-section .efpe-item .event__image img {
+  aspect-ratio: 3 / 2 !important;
+  object-fit: cover;
+}
+
+.elementor-widget.efpe-list-stacked.efpe-list-stack-ratio-4-3 .ta-efpe-section .efpe-item .event__image img {
+  aspect-ratio: 4 / 3 !important;
+  object-fit: cover;
+}
+
+.elementor-widget.efpe-list-stacked.efpe-list-stack-ratio-1-1 .ta-efpe-section .efpe-item .event__image img {
+  aspect-ratio: 1 / 1 !important;
+  object-fit: cover;
+}
+
+.elementor-widget.efpe-list-stacked.efpe-list-stack-ratio-2-1 .ta-efpe-section .efpe-item .event__image img {
+  aspect-ratio: 2 / 1 !important;
+  object-fit: cover;
+}
+
+
+// ── Pre-made Template Four (Grid): Ticket ──────────────────────────────────────────────────
+// The image with a status pill, the details, then a perforated tear-off stub with the date,
+// the price and the call to action. The card draws no box of its own: each part paints the
+// ticket paper and the shadow is a drop-shadow, so it follows the notches cut into the stub.
+// As in Eventful 2.5.0. The `.elementor-widget` ancestor outranks the Read More and Image
+// style controls (`{{WRAPPER}} .efpe-events .efpe-item .event__btn`), whose defaults would
+// otherwise paint a white button and push a gap under the image.
+@keyframes efpe-live-pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.7);
+  }
+  70% {
+    box-shadow: 0 0 0 6px rgba(255, 255, 255, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(255, 255, 255, 0);
+  }
+}
+
+.elementor-widget .ta-efpe-section .efpe-events .efpe-item.theme-four.efpe-ticket {
+  --ticket-paper: #ffffff;
+  --ticket-line: #e3e6ec;
+  --ticket-radius: 14px;
+  --ticket-notch: 11px;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: var(--ticket-radius);
+  background: transparent;
+  box-shadow: none;
+  overflow: visible;
+  filter: drop-shadow(0 1px 2px rgba(16, 24, 40, 0.08)) drop-shadow(0 10px 18px rgba(16, 24, 40, 0.07));
+  transition: transform 0.3s, filter 0.3s;
+
+  &:hover {
+    transform: translateY(-3px);
+    filter: drop-shadow(0 2px 4px rgba(16, 24, 40, 0.1)) drop-shadow(0 16px 26px rgba(16, 24, 40, 0.12));
+  }
+
+  .event__image {
+    position: relative;
+    margin: 0;
+    overflow: hidden;
+    border-radius: var(--ticket-radius) var(--ticket-radius) 0 0;
+    background: var(--ticket-paper);
+
+    > a:not(.event_category) {
+      display: block;
+    }
+
+    img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      transition: transform 0.5s;
+    }
+
+    .event_category {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      padding: 4px 10px;
+      border: 0;
+      border-radius: 50px;
+      background: rgba(255, 255, 255, 0.92);
+      color: #222222;
+      font-size: 12px;
+      line-height: 16px;
+      font-weight: 600;
+    }
+  }
+
+  &:hover .event__image img {
+    transform: scale(1.04);
+  }
+
+  .event__status {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 10px;
+    border-radius: 50px;
+    background: #ffffff;
+    color: #222222;
+    font-size: 11px;
+    line-height: 16px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+
+    &--today,
+    &--tomorrow {
+      background: var(--non_featured);
+      color: #ffffff;
+    }
+
+    // #15803d keeps the white label at 5:1 (WCAG AA); Eventful's #16a34a is 3.3:1.
+    &--live {
+      background: #15803d;
+      color: #ffffff;
+
+      &::before {
+        content: "";
+        width: 7px;
+        height: 7px;
+        border-radius: 50%;
+        background: #ffffff;
+        animation: efpe-live-pulse 1.6s infinite;
+      }
+    }
+
+    &--ended {
+      background: rgba(17, 24, 39, 0.75);
+      color: #ffffff;
+    }
+  }
+
+  .event__wrapper {
+    flex: 1;
+    gap: 10px;
+    padding: 18px 20px 16px;
+    background: var(--ticket-paper);
+  }
+
+  .event__facts {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin: 2px 0 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .event__fact {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    margin: 0;
+    color: #4b5563;
+    font-size: 13px;
+    line-height: 18px;
+
+    i {
+      flex: 0 0 auto;
+      margin-top: 2px;
+      color: var(--non_featured);
+    }
+  }
+
+  &.content_center .event__fact {
+    justify-content: center;
+  }
+
+  &.content_right .event__fact {
+    justify-content: flex-end;
+  }
+
+  .event__stub {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 20px 16px;
+    border-radius: 0 0 var(--ticket-radius) var(--ticket-radius);
+    background: var(--ticket-paper);
+    // The two notches at the tear line.
+    -webkit-mask:
+      radial-gradient(circle at 0 0, transparent var(--ticket-notch), #000 calc(var(--ticket-notch) + 0.5px)) left / 51% 100% no-repeat,
+      radial-gradient(circle at 100% 0, transparent var(--ticket-notch), #000 calc(var(--ticket-notch) + 0.5px)) right / 51% 100% no-repeat;
+    mask:
+      radial-gradient(circle at 0 0, transparent var(--ticket-notch), #000 calc(var(--ticket-notch) + 0.5px)) left / 51% 100% no-repeat,
+      radial-gradient(circle at 100% 0, transparent var(--ticket-notch), #000 calc(var(--ticket-notch) + 0.5px)) right / 51% 100% no-repeat;
+
+    // The perforation.
+    &::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: calc(var(--ticket-notch) + 6px);
+      right: calc(var(--ticket-notch) + 6px);
+      border-top: 2px dashed var(--ticket-line);
+    }
+  }
+
+  .event__stub-date {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 46px;
+    padding-right: 14px;
+    border-right: 1px solid var(--ticket-line);
+    color: var(--non_featured);
+
+    .day {
+      font-size: 24px;
+      line-height: 26px;
+      font-weight: 800;
+    }
+
+    .month {
+      font-size: 11px;
+      line-height: 14px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+  }
+
+  .event__stub-price {
+    flex: 1;
+    min-width: 0;
+
+    .event_price {
+      display: block;
+      color: #222222;
+      font-size: 15px;
+      font-weight: 700;
+
+      i {
+        margin-right: 4px;
+        color: var(--non_featured);
+      }
+
+      a {
+        display: none;
+      }
+    }
+  }
+
+  .event__buttons {
+    margin-left: auto;
+  }
+
+  .event__btn {
+    display: inline-block;
+    margin: 0;
+    padding: 8px 16px;
+    border: 0;
+    border-radius: 50px;
+    background-color: var(--non_featured);
+    color: #ffffff;
+    font-size: 13px;
+    line-height: 18px;
+    font-weight: 700;
+    white-space: nowrap;
+
+    &:hover {
+      background-color: var(--non_featured);
+      color: #ffffff;
+      opacity: 0.88;
+    }
+
+    // #6b7280 on #f3f4f6 is 4.8:1 (WCAG AA); Eventful's #9ca3af is 2.3:1.
+    &--ended,
+    &--ended:hover {
+      background-color: #f3f4f6;
+      color: #6b7280;
+      cursor: default;
+      opacity: 1;
+    }
+  }
+
+  &.is-ended .event__image img {
+    filter: grayscale(0.7);
+  }
+
+  &.eventful_featured {
+    .event__status--today,
+    .event__status--tomorrow,
+    .event__btn:not(.event__btn--ended) {
+      background-color: var(--featured);
+      color: #ffffff;
+      border: 0;
+    }
+
+    .event__fact i,
+    .event__stub-date,
+    .event__stub-price .event_price i {
+      color: var(--featured);
+    }
+  }
+}
+
+// ── Grid designs: three lines of description ───────────────────────────────────────────────
+// As in Eventful 2.5.0; "Full Content" still shows all of it. The Minimal List designs keep
+// their own treatment.
+.ta-efpe-section:not(.efpe-minimal-list-wrapper) .efpe-item {
+  &.theme-one,
+  &.theme-two,
+  &.theme-three,
+  &.theme-four {
+    .event__content:not(.event__content--full) {
+      display: -webkit-box;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 3;
+      line-clamp: 3;
+      overflow: hidden;
+
+      > p {
+        display: inline;
+        margin: 0;
+
+        &::after {
+          content: " ";
+        }
+      }
+    }
+  }
+}

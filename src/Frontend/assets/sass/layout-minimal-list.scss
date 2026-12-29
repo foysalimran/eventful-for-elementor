@@ -1,0 +1,846 @@
+// Styles for the Minimal List widget only: compiled to css/eventful.minimal-list.css, which only that
+// widget loads (EventfulAssets). Loaded after eventful.main.css, as when this was part of it.
+
+// ── Minimal List ──────────────────────────────────────────────────────────────────────────
+.ta-efpe-section.efpe-minimal-list-wrapper {
+  // Custom template: a compact thumbnail running the full height of the card, with the
+  // details beside it — as in Eventful Pro, where the card itself is the flex container and
+  // stretches its children.
+  .efpe-item.left-thumb,
+  .efpe-item.right-thumb {
+    .ta-efpe-post {
+      align-items: stretch;
+    }
+
+    .eventful__item--thumbnail {
+      flex: 0 0 120px;
+      max-width: 120px;
+      min-width: 120px;
+      height: auto;
+      margin: 0;
+
+      a {
+        display: block;
+        height: 100%;
+      }
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    }
+
+    // The gap to the text and the space above / below it, with the thumbnail left flush
+    // against the card edge.
+    .eventful__item__details {
+      margin-left: 0;
+      margin-right: 0;
+      padding: 15px 20px;
+    }
+  }
+
+  .efpe-item.right-thumb .eventful__item__details {
+    padding: 15px 20px;
+  }
+
+  // Pre-made templates keep the thumbnail beside the content on phones too.
+  .efpe-item {
+    &.theme-one,
+    &.theme-two,
+    &.theme-three {
+      // The row itself; without Pro's stylesheet nothing else makes these items flex.
+      &.left_thumb,
+      &.right_thumb {
+        display: flex;
+        align-items: stretch;
+      }
+
+      &.left_thumb {
+        flex-direction: row;
+      }
+
+      &.right_thumb {
+        flex-direction: row-reverse;
+      }
+
+      .event__image {
+        flex: 0 0 120px;
+        max-width: 120px;
+        min-width: 120px;
+
+        img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+        }
+      }
+    }
+
+    // Template One: a solid date block beside the thumbnail.
+    &.theme-one {
+      .event__wrapper {
+        padding: 15px;
+      }
+
+      .eventful__item__thumb_meta {
+        position: relative;
+        top: 0;
+        left: 0;
+        background: var(--non_featured);
+        display: flex;
+        align-items: center;
+
+        .meta_wrapper {
+          background: var(--non_featured);
+          width: 80px;
+          height: 80px;
+          border-radius: 0;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: center;
+
+          br {
+            display: none;
+          }
+        }
+      }
+
+      &.eventful_featured .eventful__item__thumb_meta {
+        background-color: var(--featured);
+
+        .meta_wrapper {
+          background-color: var(--featured);
+        }
+      }
+    }
+
+    // Template Two: bordered square thumbnail with the date badge on its corner.
+    &.theme-two {
+      position: relative;
+      overflow: visible;
+      box-shadow: none;
+      gap: 15px;
+
+      .eventful__item__thumb_meta {
+        top: -5px;
+        left: -5px;
+
+        .meta_wrapper {
+          font-size: 13px;
+          line-height: 16px;
+          padding: 8px 13px;
+
+          .day {
+            font-size: 20px;
+            line-height: 18px;
+          }
+        }
+      }
+
+      &.right_thumb .eventful__item__thumb_meta {
+        left: auto;
+        right: -5px;
+      }
+
+      .event__image {
+        position: static;
+        flex: 0 0 100px;
+        max-width: 100px;
+        min-width: 100px;
+
+        img {
+          width: 100px;
+          height: 100px;
+          object-fit: cover;
+        }
+      }
+
+      .event__wrapper {
+        padding: 0;
+        gap: 6px;
+
+        .event__meta,
+        .event__venue {
+          font-size: 13px;
+        }
+
+        .event_category {
+          line-height: 11px;
+        }
+      }
+    }
+
+    // Template Three: text only — the date on the left, title and venue on the right.
+    &.theme-three {
+      box-shadow: none;
+      border-radius: 0;
+      border-bottom: 1px solid #e8e8e8;
+      gap: 30px;
+      padding-bottom: 15px;
+
+      @media screen and (max-width: 768px) {
+        gap: 15px;
+      }
+
+      .theme_three_meta_wrapper {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        font-size: 14px;
+        flex: 0 0 190px;
+        width: 190px;
+
+        @media screen and (max-width: 480px) {
+          flex-basis: 130px;
+          width: 130px;
+        }
+
+        .meta_wrapper {
+          display: flex;
+          gap: 5px;
+          align-items: center;
+
+          .weekday_wrap {
+            display: flex;
+            flex-direction: column;
+          }
+
+          .day {
+            font-size: 32px;
+            font-weight: 700;
+          }
+        }
+
+        .event_date i {
+          margin-right: 3px;
+        }
+      }
+
+      .event__wrapper {
+        padding: 0;
+        gap: 8px;
+
+        .event__title h2 {
+          font-weight: bold;
+        }
+      }
+    }
+  }
+}
+
+// ── Pre-made Template Four: table-style rows joined inside one bordered box ──────────────
+// Event type, title with a one-line description, date and time, and a Register link. There
+// is no image, so the Content Position (left / right image) does not apply to it.
+.elementor-widget .ta-efpe-section.efpe-minimal-list-wrapper {
+  .ta_efpe:has(> div > .efpe-item.theme-four) {
+    border: 1px solid #e3e3e3;
+    border-radius: 12px;
+    overflow: hidden;
+
+    > div:last-child .efpe-item.theme-four {
+      border-bottom: 0;
+    }
+  }
+
+  // These rows are joined, as in Eventful. Elementor prints the Box Margin control (which
+  // spaces the other designs) as `.elementor-{page} .elementor-element.elementor-element-{id}
+  // .efpe-events .efpe-item.left_thumb` (six classes); with the `.elementor-widget` ancestor
+  // this is eight, so it wins.
+  .efpe-events .efpe-item.theme-four.left_thumb,
+  .efpe-events .efpe-item.theme-four.right_thumb {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 24px;
+    margin: 0;
+    padding: 24px;
+    border: 0;
+    border-bottom: 1px solid #e3e3e3;
+    border-radius: 0;
+    box-shadow: none;
+    background-color: #ffffff;
+
+    .event__type {
+      flex: 0 0 22%;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .event__type-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex: 0 0 32px;
+      width: 32px;
+      height: 32px;
+      border-radius: 4px;
+      background-color: var(--non_featured);
+      color: #ffffff;
+      font-size: 15px;
+    }
+
+    .event__type-label {
+      font-size: 12px;
+      line-height: 16px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #222222;
+    }
+
+    .event__wrapper {
+      flex: 1 1 0;
+      min-width: 0;
+      padding: 0;
+      gap: 6px;
+    }
+
+    .event__title {
+      h2,
+      a {
+        font-size: 16px;
+        line-height: 22px;
+        font-weight: 600;
+      }
+    }
+
+    .event__content {
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+
+      p {
+        display: inline;
+        margin: 0;
+      }
+    }
+
+    // #5F6680 is 5.7:1 on white (WCAG AA); Eventful's #939292 is 3.1:1.
+    .event__schedule {
+      flex: 0 0 190px;
+      font-size: 12px;
+      line-height: 16px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #5F6680;
+    }
+
+    .event__buttons {
+      flex: 0 0 140px;
+      text-align: right;
+    }
+
+    .event__btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 0;
+      border: 0;
+      border-radius: 0;
+      background-color: transparent;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--non_featured);
+
+      i {
+        font-size: 14px;
+        transition: transform 0.3s;
+      }
+
+      &:hover {
+        background-color: transparent;
+        color: var(--non_featured);
+
+        i {
+          transform: translateX(4px);
+        }
+      }
+    }
+
+    .event__btn--ended,
+    .event__btn--ended:hover {
+      color: #5F6680;
+      cursor: default;
+    }
+
+    &.eventful_featured {
+      .event__type-icon {
+        background-color: var(--featured);
+      }
+
+      .event__btn:not(.event__btn--ended) {
+        color: var(--featured);
+        background-color: transparent;
+      }
+    }
+
+    @media screen and (max-width: 767px) {
+      flex-wrap: wrap;
+      gap: 12px;
+      padding: 18px;
+
+      .event__type,
+      .event__wrapper,
+      .event__schedule,
+      .event__buttons {
+        flex: 1 1 100%;
+      }
+
+      .event__content {
+        white-space: normal;
+      }
+
+      .event__buttons {
+        text-align: left;
+      }
+    }
+  }
+}
+
+// Narrow columns on wide screens stack the same way (Stack on Mobile measures the list).
+.elementor-widget.efpe-list-stacked .ta-efpe-section.efpe-minimal-list-wrapper .efpe-events .efpe-item.theme-four {
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 18px;
+
+  .event__type,
+  .event__wrapper,
+  .event__schedule,
+  .event__buttons {
+    flex: 1 1 100%;
+  }
+
+  .event__content {
+    white-space: normal;
+  }
+
+  .event__buttons {
+    text-align: left;
+  }
+}
+
+// ── Pre-made Template Five: Launch Countdown ─────────────────────────────────────────────
+// A live flip-clock, the date and title, a "Remind me" link and an arrow, with a fuse along
+// the bottom that fills as the start nears. `data-state` (counting / live / ended) is
+// rendered server-side and kept current by efpe-common.js, which also ticks the clock. As in
+// Eventful 2.5.0. The rows are separate cards, so the Box Margin control still spaces them.
+@keyframes efpe-fuse-spark {
+  0%,
+  100% {
+    opacity: 1;
+    transform: translate(50%, -50%) scale(1);
+  }
+
+  50% {
+    opacity: 0.65;
+    transform: translate(50%, -50%) scale(1.35);
+  }
+}
+
+@keyframes efpe-live-glow {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(22, 163, 74, 0.45);
+  }
+
+  50% {
+    box-shadow: 0 0 0 8px rgba(22, 163, 74, 0);
+  }
+}
+
+@mixin efpe-countdown-stacked {
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 18px 18px 22px;
+
+  .event__clock,
+  .event__wrapper {
+    flex: 1 1 100%;
+  }
+
+  .event__clock-value {
+    min-width: 44px;
+    height: 50px;
+    font-size: 22px;
+  }
+
+  .event__actions {
+    flex: 1 1 100%;
+    justify-content: space-between;
+  }
+}
+
+.ta-efpe-section.efpe-minimal-list-wrapper .efpe-events .efpe-item.efpe-countdown {
+  --clock-ink: color-mix(in srgb, var(--non_featured) 80%, #000000);
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 24px;
+  padding: 20px 22px 24px;
+  border: 1px solid #eceef2;
+  border-radius: 18px;
+  background: #ffffff linear-gradient(110deg, color-mix(in srgb, var(--non_featured) 7%, #ffffff) 0%, #ffffff 40%);
+  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
+  overflow: hidden;
+  text-align: var(--content_alignment, left);
+  transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+
+  &:hover {
+    transform: translateY(-2px);
+    border-color: color-mix(in srgb, var(--non_featured) 30%, #ffffff);
+    box-shadow: 0 16px 32px -20px rgba(16, 24, 40, 0.45);
+  }
+
+  // The flip-clock.
+  .event__clock {
+    position: relative;
+    flex: 0 0 auto;
+  }
+
+  .event__clock-units {
+    display: flex;
+    gap: 6px;
+  }
+
+  .event__clock-unit {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .event__clock-value {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 48px;
+    height: 54px;
+    padding: 0 6px;
+    border-radius: 10px;
+    background: linear-gradient(180deg, color-mix(in srgb, var(--clock-ink) 86%, #ffffff) 0 50%, var(--clock-ink) 50% 100%);
+    box-shadow: 0 8px 16px -10px rgba(15, 23, 42, 0.7), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+    color: #ffffff;
+    font-size: 26px;
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: 0.02em;
+    font-variant-numeric: tabular-nums;
+
+    // The hinge across the middle of each card.
+    &::after {
+      content: "";
+      position: absolute;
+      top: 50%;
+      left: 0;
+      right: 0;
+      height: 1px;
+      background: rgba(0, 0, 0, 0.45);
+    }
+  }
+
+  .event__clock-label {
+    color: #5F6680;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  .event__clock-live,
+  .event__clock-ended {
+    display: none;
+  }
+
+  // The details.
+  .event__wrapper {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 0;
+    gap: 6px;
+    padding: 0;
+  }
+
+  .event__kicker {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: var(--non_featured);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  .event__title {
+    h2,
+    a {
+      margin: 0;
+      color: #222222;
+      font-size: 19px;
+      line-height: 25px;
+      font-weight: 800;
+      word-break: break-word;
+    }
+
+    a:hover {
+      color: var(--non_featured);
+    }
+  }
+
+  .event__facts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 14px;
+    color: #5F6680;
+    font-size: 13px;
+    line-height: 18px;
+
+    i {
+      margin-right: 5px;
+    }
+  }
+
+  &.content_center {
+    .event__kicker,
+    .event__facts {
+      justify-content: center;
+    }
+  }
+
+  &.content_right {
+    .event__kicker,
+    .event__facts {
+      justify-content: flex-end;
+    }
+  }
+
+  // The actions.
+  .event__actions {
+    display: flex;
+    flex: 0 0 auto;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .event__remind {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 14px;
+    border: 1px solid #e5e7eb;
+    border-radius: 50px;
+    background: #ffffff;
+    color: #111827;
+    font-size: 13px;
+    font-weight: 700;
+    white-space: nowrap;
+    text-decoration: none;
+
+    i {
+      color: var(--non_featured);
+      font-size: 15px;
+      transition: transform 0.3s;
+    }
+
+    &:hover {
+      border-color: var(--non_featured);
+      color: #111827;
+
+      i {
+        transform: rotate(-15deg);
+      }
+    }
+  }
+
+  .event__go {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: var(--non_featured);
+    color: #ffffff;
+    font-size: 18px;
+    text-decoration: none;
+    transition: transform 0.3s;
+
+    &:hover {
+      color: #ffffff;
+      transform: translateX(3px);
+    }
+  }
+
+  // The fuse: fills over the last 30 days, with a spark at the tip.
+  .event__fuse {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 4px;
+    background: #f1f2f5;
+  }
+
+  .event__fuse-bar {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: calc(var(--fuse, 0) * 100%);
+    background: linear-gradient(90deg, color-mix(in srgb, var(--non_featured) 35%, #ffffff), var(--non_featured));
+    transition: width 1s linear;
+
+    &::after {
+      content: "";
+      position: absolute;
+      top: 50%;
+      right: 0;
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: #f59e0b;
+      box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.25), 0 0 10px 2px rgba(245, 158, 11, 0.6);
+      transform: translate(50%, -50%);
+      animation: efpe-fuse-spark 1.2s ease-in-out infinite;
+    }
+  }
+
+  // On now: the clock becomes a pulsing badge and the fuse is fully lit. #15803d keeps the
+  // white label at 5:1 (WCAG AA).
+  &[data-state="live"] {
+    border-color: rgba(22, 163, 74, 0.35);
+    background: #ffffff linear-gradient(110deg, rgba(22, 163, 74, 0.08) 0%, #ffffff 40%);
+
+    .event__clock-units {
+      visibility: hidden;
+    }
+
+    .event__clock-live {
+      position: absolute;
+      inset: 0 0 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border-radius: 12px;
+      background: #15803d;
+      color: #ffffff;
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      animation: efpe-live-glow 1.8s infinite;
+
+      &::before {
+        content: "";
+        width: 9px;
+        height: 9px;
+        border-radius: 50%;
+        background: #ffffff;
+      }
+    }
+
+    .event__kicker {
+      color: #15803d;
+    }
+
+    .event__fuse-bar {
+      width: 100%;
+      background: #16a34a;
+
+      &::after {
+        display: none;
+      }
+    }
+  }
+
+  // Over: grey cards with an "Ended" stamp across them.
+  &[data-state="ended"] {
+    background: #fafafa;
+
+    .event__clock-value {
+      background: #e5e7eb;
+      box-shadow: none;
+      color: #6b7280;
+
+      &::after {
+        background: rgba(255, 255, 255, 0.7);
+      }
+    }
+
+    .event__clock-ended {
+      position: absolute;
+      top: 27px;
+      left: 50%;
+      display: block;
+      padding: 3px 12px;
+      border: 2px solid #dc2626;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.9);
+      color: #dc2626;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      transform: translate(-50%, -50%) rotate(-8deg);
+    }
+
+    .event__kicker {
+      color: #6b7280;
+    }
+
+    .event__title a {
+      color: #5F6680;
+    }
+
+    .event__remind {
+      display: none;
+    }
+
+    .event__fuse-bar {
+      width: 100%;
+      background: #d1d5db;
+
+      &::after {
+        display: none;
+      }
+    }
+  }
+
+  // Featured colours only while counting down; live and ended keep their own.
+  &.eventful_featured[data-state="counting"] {
+    --clock-ink: color-mix(in srgb, var(--featured) 80%, #000000);
+
+    .event__kicker,
+    .event__remind i {
+      color: var(--featured);
+    }
+
+    .event__go {
+      background: var(--featured);
+    }
+
+    .event__fuse-bar {
+      background: linear-gradient(90deg, color-mix(in srgb, var(--featured) 35%, #ffffff), var(--featured));
+    }
+  }
+
+  @media screen and (max-width: 680px) {
+    @include efpe-countdown-stacked;
+  }
+}
+
+// Narrow columns on wide screens stack the same way (Stack on Mobile measures the list).
+.elementor-widget.efpe-list-stacked .ta-efpe-section.efpe-minimal-list-wrapper .efpe-events .efpe-item.efpe-countdown {
+  @include efpe-countdown-stacked;
+}
