@@ -1,6 +1,6 @@
 {
   "name": "eventful-for-elementor",
-  "version": "2.6.2",
+  "version": "2.6.3",
   "description": "Plugin boilerplate description.",
   "main": "index.js",
   "scripts": {

@@ -5,7 +5,7 @@ Tags: elementor, events, the events calendar, events grid, event calendar
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.6.2
+Stable tag: 2.6.3
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -343,6 +343,9 @@ Absolutely. Use the [Support Forum](https://wordpress.org/support/plugin/eventfu
 
 == Upgrade Notice ==
 
+= 2.6.3 =
+Fixes the page jumping while scrolling when images load.
+
 = 2.6.2 =
 Fixes the Slider, and search and filters on the Slider and Timeline. Widgets with no events now show a "No events found" message, also on page load.
 
@@ -380,6 +383,9 @@ Adds timeline fill and track colours, Minimal List image fit and Stack on Mobile
 Security and privacy release: removes the Appsero tracking library and fixes an escaping issue. Restores widgets saved by 1.0.0-1.1.0. Event meta text, venue names, excerpt links, carousel spacing and carousel columns may look slightly different (see changelog).
 
 == Changelog ==
+= 2.6.3 - 1 January 2027 =
+* Fixed: The page jumped while scrolling, because lazy-loaded images kept a square space until they loaded.
+
 = 2.6.2 - 27 December 2026 =
 * Fixed: The Slider did not slide when the free plugin was used on its own.
 * Fixed: Search and filters did nothing on the Slider and Timeline when the free plugin was used on its own.
