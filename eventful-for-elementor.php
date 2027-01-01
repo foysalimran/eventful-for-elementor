@@ -4,7 +4,7 @@
  * Plugin Name:       Eventful For Elementor
  * Plugin URI:        https://wpeventful.com/elementor/
  * Description:       Seamlessly showcase events from The Events Calendar or Eventful in Elementor with customizable widgets and dynamic layouts.
- * Version:           2.6.2
+ * Version:           2.6.3
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Author:            ThemeAtelier
@@ -24,7 +24,7 @@ if (!defined('ABSPATH')) exit();
 require_once __DIR__ . '/vendor/autoload.php';
 
 if (!defined('EVENTFUL_ELEMENTOR_VERSION')) {
-    define('EVENTFUL_ELEMENTOR_VERSION', '2.6.2');
+    define('EVENTFUL_ELEMENTOR_VERSION', '2.6.3');
 }
 if (!defined('MINIMUM_ELEMENTOR_VERSION')) {
     define('MINIMUM_ELEMENTOR_VERSION', '3.5.0');
